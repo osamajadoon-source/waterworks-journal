@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Submit an Article — WaterWorks Journal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;1,500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap">
+    <a href="index.html" class="wordmark">Water<span>Works</span> Journal</a>
+    <nav class="primary">
+      <a href="index.html#articles">Articles</a>
+      <a href="index.html#about">About</a>
+      <a href="submit.html">Submit</a>
+    </nav>
+  </div>
+</header>
+
+<section style="padding: 64px 0 96px;">
+  <div class="wrap">
+    <div class="eyebrow" style="color: var(--copper);">Submission — Station 0</div>
+    <h2 class="section-title">Submit an Article</h2>
+    <p class="section-sub">Fill in your details below. You'll be sent to a secure Stripe checkout to pay the one-time publishing fee — your submission is recorded as soon as payment is confirmed.</p>
+
+    <form id="submission-form" class="form-card">
+      <label for="title">Article Title</label>
+      <input type="text" id="title" name="title" required>
+
+      <label for="author">Author Name</label>
+      <input type="text" id="author" name="author" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="affiliation">Affiliation / Organisation</label>
+      <input type="text" id="affiliation" name="affiliation">
+
+      <label for="category">Category</label>
+      <select id="category" name="category">
+        <option>Civil Engineering</option>
+        <option>Environmental Engineering</option>
+        <option>Water Engineering</option>
+        <option>Hydrology & Catchment Management</option>
+      </select>
+
+      <label for="abstract">Abstract</label>
+      <textarea id="abstract" name="abstract" required placeholder="200–300 words summarising the article"></textarea>
+
+      <label for="manuscript">Manuscript Link</label>
+      <input type="url" id="manuscript" name="manuscript" placeholder="Google Drive / Dropbox link to your draft (Word or PDF)" required>
+      <p class="form-note">Upload your draft to Drive or Dropbox, set sharing to "anyone with the link," and paste it here.</p>
+
+      <button type="submit" class="btn primary" style="margin-top: 28px; border: none; cursor: pointer;">Continue to Payment →</button>
+      <div id="form-status"></div>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap" style="display:flex; justify-content:space-between; width:100%;">
+    <span>© 2026 WaterWorks Journal</span>
+    <span>waterworksjournal.com</span>
+  </div>
+</footer>
+
+<script>
+// Replace with your deployed Cloudflare Worker URL (see worker/README.md)
+const WORKER_URL = "https://waterworks-payments.YOUR-SUBDOMAIN.workers.dev";
+
+document.getElementById("submission-form").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const statusEl = document.getElementById("form-status");
+  const btn = e.target.querySelector("button[type=submit]");
+  const data = Object.fromEntries(new FormData(e.target).entries());
+
+  btn.disabled = true;
+  btn.textContent = "Redirecting to payment…";
+  statusEl.textContent = "";
+
+  try {
+    const res = await fetch(`${WORKER_URL}/create-checkout-session`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(data)
+    });
+    if (!res.ok) throw new Error("Could not start checkout");
+    const { url } = await res.json();
+    window.location.href = url; // redirect to Stripe Checkout
+  } catch (err) {
+    statusEl.textContent = "Something went wrong — please try again or email us directly.";
+    statusEl.style.color = "#B4652A";
+    btn.disabled = false;
+    btn.textContent = "Continue to Payment →";
+  }
+});
+</script>
+
+</body>
+</html>
