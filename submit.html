@@ -5,28 +5,35 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Submit an Article — WaterWorks Journal</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;1,500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
 
-<header class="site-head">
+<div class="title-bar">
   <div class="wrap">
-    <a href="index.html" class="wordmark">Water<span>Works</span> Journal</a>
-    <nav class="primary">
-      <a href="index.html#articles">Articles</a>
-      <a href="index.html#about">About</a>
-      <a href="submit.html">Submit</a>
-    </nav>
+    <h1>WaterWorks Journal</h1>
+    <span class="badge">GLOBAL EDITION</span>
   </div>
-</header>
+</div>
 
-<section style="padding: 64px 0 96px;">
+<nav class="site-nav">
   <div class="wrap">
-    <div class="eyebrow" style="color: var(--copper);">Submission — Station 0</div>
-    <h2 class="section-title">Submit an Article</h2>
-    <p class="section-sub">Fill in your details below. You'll be sent to a secure Stripe checkout to pay the one-time publishing fee — your submission is recorded as soon as payment is confirmed.</p>
+    <a href="index.html">Journal Home</a>
+    <a href="index.html#articles">Current Issue</a>
+    <a href="index.html#articles">All Articles</a>
+    <a href="index.html#about">About</a>
+    <a href="submit.html">Submit</a>
+  </div>
+</nav>
 
+<div class="wrap page-header">
+  <div class="kicker">Submission</div>
+  <h2>Submit an Article</h2>
+  <p>Fill in your details below. You'll be sent to a secure Stripe checkout to pay the one-time publishing fee — your submission is recorded as soon as payment is confirmed.</p>
+</div>
+
+<div class="wrap">
     <form id="submission-form" class="form-card">
       <label for="title">Article Title</label>
       <input type="text" id="title" name="title" required>
@@ -55,14 +62,13 @@
       <input type="url" id="manuscript" name="manuscript" placeholder="Google Drive / Dropbox link to your draft (Word or PDF)" required>
       <p class="form-note">Upload your draft to Drive or Dropbox, set sharing to "anyone with the link," and paste it here.</p>
 
-      <button type="submit" class="btn primary" style="margin-top: 28px; border: none; cursor: pointer;">Continue to Payment →</button>
+      <button type="submit" class="btn primary" style="margin-top: 28px;">Continue to Payment →</button>
       <div id="form-status"></div>
     </form>
-  </div>
-</section>
+</div>
 
 <footer>
-  <div class="wrap" style="display:flex; justify-content:space-between; width:100%;">
+  <div class="wrap">
     <span>© 2026 WaterWorks Journal</span>
     <span>waterworksjournal.com</span>
   </div>
@@ -70,7 +76,7 @@
 
 <script>
 // Replace with your deployed Cloudflare Worker URL (see worker/README.md)
-const WORKER_URL = "https://waterworks-payments.osamajadoon.workers.dev";
+const WORKER_URL = "https://waterworks-payments.YOUR-SUBDOMAIN.workers.dev";
 
 document.getElementById("submission-form").addEventListener("submit", async (e) => {
   e.preventDefault();
