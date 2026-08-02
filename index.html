@@ -6,105 +6,109 @@
 <title>WaterWorks Journal — Civil, Environmental & Water Engineering</title>
 <meta name="description" content="An open, global publication for civil, environmental, and water engineering practice and research.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;1,500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
 
-<header class="site-head">
+<div class="title-bar">
   <div class="wrap">
-    <a href="index.html" class="wordmark">Water<span>Works</span> Journal</a>
-    <nav class="primary">
-      <a href="#articles">Articles</a>
-      <a href="#about">About</a>
-      <a href="submit.html">Submit</a>
-      <a href="submit.html" class="btn primary">Submit an Article</a>
-    </nav>
+    <h1>WaterWorks Journal</h1>
   </div>
-</header>
+</div>
 
-<section class="hero">
-  <svg class="hero-contours" viewBox="0 0 1080 500" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
-    <g fill="none" stroke="#0E7C77" stroke-width="1">
-      <path d="M-50,420 C 200,380 350,460 600,410 S 900,340 1130,400" opacity="0.5"/>
-      <path d="M-50,450 C 220,410 380,480 620,440 S 920,370 1130,430" opacity="0.4"/>
-      <path d="M-50,480 C 240,440 400,500 640,470 S 940,400 1130,460" opacity="0.3"/>
-      <path d="M-50,80 C 250,40 420,120 700,70 S 980,10 1130,60" opacity="0.35"/>
-      <path d="M-50,50 C 260,10 440,90 720,40 S 1000,-20 1130,30" opacity="0.25"/>
-    </g>
-  </svg>
+<nav class="site-nav">
   <div class="wrap">
-    <div class="eyebrow">Vol. 01 — Est. 2026 — Global Edition</div>
-    <h1 class="hero-title">Field notes and findings for <em>civil, environmental & water</em> engineers.</h1>
-    <p class="hero-sub">WaterWorks Journal publishes practitioner-written articles on hydrology, catchment management, infrastructure, and sustainable design — open to engineers anywhere in the world.</p>
-    <div class="hero-cta">
-      <a href="submit.html" class="btn primary" style="border-color: var(--teal); background: var(--teal);">Submit an Article</a>
-      <a href="#articles" class="btn">Read the Journal</a>
-    </div>
+    <a href="index.html">Journal Home</a>
+    <a href="#articles">Current Issue</a>
+    <a href="#articles">All Articles</a>
+    <a href="index.html#about">About</a>
+    <a href="submit.html">Submit</a>
   </div>
-</section>
+</nav>
 
-<section class="stations">
-  <div class="wrap">
-    <div class="station">
-      <div class="stat">Global</div>
-      <div class="label">Open to authors worldwide</div>
-    </div>
-    <div class="station">
-      <div class="stat">$—</div>
-      <div class="label">One-time publishing fee</div>
-    </div>
-    <div class="station">
-      <div class="stat">No PR</div>
-      <div class="label">Editorial review, not peer review</div>
-    </div>
-  </div>
-</section>
+<div class="wrap" style="padding: 32px 0 8px;">
+  <p style="max-width: 880px; color: #374151; font-size: 15px; line-height: 1.7;">
+    WaterWorks Journal publishes original research, review papers, and case studies at the intersection of civil, environmental, and water engineering. The journal brings together engineering practice, resource management, and policy, favoring applied, replicable work that speaks to real-world challenges in irrigation, water supply, and infrastructure — particularly in resource-constrained settings. Contributions are welcomed across watershed management and planning; flood modeling, forecasting, and routing; irrigation, drainage, and salinity control in cultivated land; wastewater reuse and recycling; groundwater management for agricultural sustainability; water purification through emerging materials and nanotechnology; energy-efficient irrigation and delivery systems; environmental remediation; institutional and policy frameworks for urban and agricultural water use; and the growing application of artificial intelligence and machine learning across civil and water resources engineering. The journal is especially interested in work that connects research to practice and supports data-driven, climate-resilient approaches to managing water resources.
+  </p>
+</div>
 
-<section id="articles">
-  <div class="wrap">
-    <h2 class="section-title">Latest Articles</h2>
-    <p class="section-sub">Indexed by station number — the order they were surveyed into the journal, not a ranking.</p>
+<div class="content-grid wrap">
+  <main>
+    <div class="tabs">
+      <button class="active">Most Recent</button>
+      <button>Most Read</button>
+    </div>
 
-    <div class="article-row">
-      <div class="station-code">STA. 0+00</div>
-      <div>
-        <h3>Sample Article — Replace With Your First Publication</h3>
-        <div class="meta">CIVIL ENGINEERING · AUG 2026</div>
+    <div id="articles">
+      <div class="article-item">
+        <div class="kicker">Civil Engineering</div>
+        <h3><a href="#">Sample Article — Replace With Your First Publication</a></h3>
+        <div class="byline">By Author Name · August 2026</div>
       </div>
-      <a href="#" class="read">Read →</a>
-    </div>
 
-    <div class="article-row">
-      <div class="station-code">STA. 1+00</div>
-      <div>
-        <h3>Placeholder — Add Your Second Article Here</h3>
-        <div class="meta">WATER ENGINEERING · AUG 2026</div>
+      <div class="article-item">
+        <div class="kicker">Water Engineering</div>
+        <h3><a href="#">Placeholder — Add Your Second Article Here</a></h3>
+        <div class="byline">By Author Name · August 2026</div>
       </div>
-      <a href="#" class="read">Read →</a>
+
+      <div class="article-item">
+        <div class="kicker">Environmental Engineering</div>
+        <h3><a href="#">Placeholder — Add Your Third Article Here</a></h3>
+        <div class="byline">By Author Name · August 2026</div>
+      </div>
     </div>
 
-  </div>
-</section>
+    <a href="#articles" class="view-more">View More Articles →</a>
+  </main>
 
-<section class="submit-panel" id="about">
+  <aside>
+    <div class="side-card">
+      <div class="issue-cover">
+        <div class="vol">VOL. 01 · ISSUE 01</div>
+        <div class="name">Current Issue<br>Issue In Progress</div>
+      </div>
+      <div class="label">Frequency</div>
+      <div class="current-issue">Rolling — published as accepted</div>
+      <div class="btn-stack">
+        <a href="submit.html" class="btn primary">Submit an Article</a>
+        <a href="index.html#about" class="btn">About This Journal</a>
+      </div>
+    </div>
+
+    <div class="side-card">
+      <h4>Journal Information</h4>
+      <ul class="meta-list">
+        <li><span class="k">Scope</span><span>Civil, Environmental & Water Engineering</span></li>
+        <li><span class="k">Review</span><span>Editorial review</span></li>
+        <li><span class="k">Access</span><span>Open access</span></li>
+        <li><span class="k">Region</span><span>Global</span></li>
+      </ul>
+    </div>
+  </aside>
+</div>
+
+<div class="fee-panel" id="about">
   <div class="wrap">
-    <h2 class="section-title">Publish With Us</h2>
-    <p class="section-sub">A straightforward, one-time fee covers editorial review, formatting, and permanent hosting of your article.</p>
-    <div class="fee-card">
-      <div class="amount">Publishing Fee</div>
+    <div>
+      <h2>Publish With WaterWorks Journal</h2>
+      <p>A straightforward, one-time fee covers editorial review, formatting, and permanent hosting of your article — open to engineers anywhere in the world.</p>
+    </div>
+    <div class="fee-box">
+      <div class="amount-label">Publishing Fee</div>
       <ul>
         <li>Editorial review (not full peer review)</li>
         <li>Formatted, permanent article page</li>
         <li>Author profile & citation link</li>
       </ul>
-      <a href="submit.html" class="btn primary">Start a Submission</a>
+      <a href="submit.html" class="btn primary" style="border:none;">Start a Submission</a>
     </div>
   </div>
-</section>
+</div>
 
 <footer>
-  <div class="wrap" style="display:flex; justify-content:space-between; width:100%;">
+  <div class="wrap">
     <span>© 2026 WaterWorks Journal</span>
     <span>waterworksjournal.com</span>
   </div>
