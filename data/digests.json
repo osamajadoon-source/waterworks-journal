@@ -3,204 +3,189 @@
   "date": "2026-12-10",
   "items": [
    {
-    "doi": "10.3390/w18243095",
-    "title": "Perched Saturated Zone in the Basal Portion of the Replacement Fill of an Aged Clay-Core Dam: Seepage Pathway Contribution Analysis and Assessment of Pathway-Specific Rehabilitation Effects",
+    "doi": "10.64488/kwmij.v2i2.62",
+    "title": "Integrating Vertical Green Façades to Enhance Energy Efficiency in Mixed-Use Buildings in a Highland Tropical Climate: A Mixed-Methods Study of Jos, Nigeria",
     "authors": [
-     "Jinwen He",
-     "Zhixuan Shi",
-     "Haipeng Yang",
-     "Kai Wang",
-     "Chunling Pan",
-     "Congkai Lin"
+     "Rhema Emmanuel Ogwurike",
+     "Henry Emusa",
+     "Abraham Atai"
     ],
-    "journal": "Water",
-    "date": "2026-12-09",
-    "url": "https://doi.org/10.3390/w18243095",
+    "journal": "Knowledge Web Multidisciplinary International Journal",
+    "date": "2027-11-14",
+    "url": "https://doi.org/10.64488/kwmij.v2i2.62",
     "cc_by": true,
-    "license": "https://creativecommons.org/licenses/by/4.0/ https://creativecommons.org/licenses/by/4.0/",
-    "excerpt": "A perched saturated zone in the basal portion of the replacement fill of aged clay-core dams threatens seepage stability and is governed by multiple seepage pathways through the core, foundation, and shallow-bedrock groundwater.",
-    "source": "Crossref"
+    "license": "cc-by",
+    "excerpt": "Mixed-use buildings in Nigeria are among the most energy-intensive building typologies because their reinforced-concrete and glazed envelopes admit large quantities of solar heat, while unreliable grid supply forces dependence on fossil-fuelled standby generators.",
+    "source": "OpenAlex"
    },
    {
-    "doi": "10.3390/w18243090",
-    "title": "Enhanced Sonochemical Oxidation Using Ultra-Fine Bubbles and Acidic Electrolyzed Water for Water-Treatment Applications",
+    "doi": "10.52293/wes.1206.1120",
+    "title": "Isolation and Characterization of Gram-Negative Bacterial Strains for Biodegradation of Crystal Violet and Safranin from Textile Sources",
     "authors": [
-     "Koya Kawai",
-     "Yuta Fujimura",
-     "Akiomi Ushida"
+     "Mohammad Ariful Islam"
     ],
-    "journal": "Water",
-    "date": "2026-12-09",
-    "url": "https://doi.org/10.3390/w18243090",
+    "journal": "Water and Environmental Sustainability",
+    "date": "2027-09-30",
+    "url": "https://doi.org/10.52293/wes.1206.1120",
     "cc_by": true,
-    "license": "https://creativecommons.org/licenses/by/4.0/ https://creativecommons.org/licenses/by/4.0/",
-    "excerpt": "The performance of sonochemical oxidation processes is of considerable interest for advancing water-treatment technologies. This study investigated the effects of ultra-fine bubbles (UFBs) and acidic electrolyzed water (EW) on the ultrasonic degradation of methylene blue as a model dye compound.",
-    "source": "Crossref"
+    "license": "cc-by",
+    "excerpt": "The extensive use of synthetic dyes in textile industries has led to severe environmental pollution, particularly in developing regions such as South Asia, where inadequate wastewater management persists. Crystal Violet (CV) and Safranin (SF), belonging to the triphenylmethane and phenazine dye groups respectively, are highly stable, toxic, and resistant to conventional treatment methods.",
+    "source": "OpenAlex"
    },
    {
-    "doi": "10.3390/w18243088",
-    "title": "Hydrochemical Assessment and Exploratory Machine Learning Analysis of Nitrate Contamination in Groundwater of the Garet Tarf Alluvial Plain, NE Algeria",
+    "doi": "10.52293/wes.1206.1126",
+    "title": "Developing Resilient Water Supplies for Great Plains Native American Reservations: Rosebud Sioux Tribe (South Dakota, USA) Challenges",
     "authors": [
-     "Djoudi Salima",
-     "Pistre Séverin"
+     "Robert G. Maliva"
     ],
-    "journal": "Water",
-    "date": "2026-12-09",
-    "url": "https://doi.org/10.3390/w18243088",
+    "journal": "Water and Environmental Sustainability",
+    "date": "2027-09-30",
+    "url": "https://doi.org/10.52293/wes.1206.1126",
     "cc_by": true,
-    "license": "https://creativecommons.org/licenses/by/4.0/ https://creativecommons.org/licenses/by/4.0/",
-    "excerpt": "The pollution of the shallow groundwater with nitrate (NO3−) is considered as one of the problems concerning the water quality of semi-arid agricultural zones of northeastern Algeria.",
-    "source": "Crossref"
+    "license": "cc-by",
+    "excerpt": "The Rosebud Sioux Tribe of southern South Dakota provides a case of study of the challenges Native American tribes in the Great Plains region face in developing sustainable water supplies that are resilient to both droughts and long-term climate change.",
+    "source": "OpenAlex"
    },
    {
-    "doi": "10.3390/w18243093",
-    "title": "Evaluation of Orthophosphate Release During H2O2-AOP Disintegration of Waste Activated Sludge Involving EBPR",
+    "doi": "10.52293/wes.1206.1124",
+    "title": "Assessing Water, Sanitation and Hygiene (WASH) Practices, Management and Sustainability in Akwanga Town, Nasarawa State, Nigeria",
     "authors": [
-     "Sandip Saha",
-     "Simone Tränckner",
-     "Eric Timmermann",
-     "Jens Tränckner"
+     "Andesikuteb Yakubu Ali"
     ],
-    "journal": "Water",
-    "date": "2026-12-09",
-    "url": "https://doi.org/10.3390/w18243093",
+    "journal": "Water and Environmental Sustainability",
+    "date": "2027-09-30",
+    "url": "https://doi.org/10.52293/wes.1206.1124",
     "cc_by": true,
-    "license": "https://creativecommons.org/licenses/by/4.0/ https://creativecommons.org/licenses/by/4.0/",
-    "excerpt": "Advanced oxidation processes (AOPs) based on hydrogen peroxide (H2O2) are widely used for disintegrating sewage sludge. However, the specific impact of these processes on the recovery of phosphorus (P) within economically viable intermediate temperature ranges is not well understood.",
-    "source": "Crossref"
+    "license": "cc-by",
+    "excerpt": "Access to safe water, improved sanitation, and hygiene (WASH) services remains a critical challenge in many developing regions, particularly in sub-Saharan Africa. This study examines the current state of WASH practices, infrastructure, and management in Akwanga Town, Nasarawa State, Nigeria, with a focus on sustainability, accessibility, equity, and user perception.",
+    "source": "OpenAlex"
    },
    {
-    "doi": "10.2166/wcc.2026.283",
-    "title": "An evaluation of long-term warming trends in Silverwood Lake, a drinking-water reservoir",
+    "doi": "10.52293/wes.1206.1123",
+    "title": "Floodplain ecosystems' resilience to extreme seasonal floods: Predisposition of Upper Guinea floodplains, republic of Guinea",
     "authors": [
-     "Tamara Bader",
-     "Mel Suffet"
+     "Demba Aïssata Samoura"
     ],
-    "journal": "Journal of Water and Climate Change",
-    "date": "2026-12-08",
-    "url": "https://doi.org/10.2166/wcc.2026.283",
+    "journal": "Water and Environmental Sustainability",
+    "date": "2027-09-30",
+    "url": "https://doi.org/10.52293/wes.1206.1123",
     "cc_by": true,
-    "license": "http://creativecommons.org/licenses/by/4.0/",
-    "excerpt": "Few studies examine the effects of climate change on thermal regimes of managed reservoirs. This study evaluated whether Silverwood Lake, a man-made reservoir within California's State Water Project, has experienced shifts in surface temperature over five decades.",
-    "source": "Crossref"
+    "license": "cc-by",
+    "excerpt": "Floodplains are of great ecological and agricultural importance worldwide. However, the increase in extreme weather events, including severe floods and prolonged droughts, raises concerns about the sustainability of their ecosystems and farming practices as primary sources of income for developing countries.",
+    "source": "OpenAlex"
    },
    {
-    "doi": "10.1016/j.hydrch.2026.100068",
-    "title": "Effects of land use and landscape patterns on water quality in the Huaihe River Basin at multiple temporal and spatial scales",
+    "doi": "10.5281/zenodo.23598006",
+    "title": "Renewable Energy Champions Initiative",
     "authors": [
-     "Jiaheng Yan",
-     "Hoque Anamul",
-     "Xuanyi Wu",
-     "Yanjun Wu",
-     "Shuyou Zhu",
-     "Xixi Chen"
+     "REN21"
     ],
-    "journal": "Hydrology Research",
-    "date": "2027-01",
-    "url": "https://doi.org/10.1016/j.hydrch.2026.100068",
+    "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+    "date": "2027-05-07",
+    "url": "https://doi.org/10.5281/zenodo.23598006",
     "cc_by": true,
-    "license": "https://www.elsevier.com/tdm/userlicense/1.0/ https://www.elsevier.com/legal/tdmrep-license http://creativecommons.org/licenses/by/4.0/",
-    "excerpt": "",
-    "source": "Crossref"
+    "license": "cc-by",
+    "excerpt": "REN21 has launched the Renewable Energy Champions Initiative—a bold new effort to fast-track the shift to resilient, renewables-based economies. Announced at the Caribbean Renewable Energy Forum in Miami, the initiative connects national decision makers with a network of former ministers and senior officials from the Global South who have already led successful energy transitions.",
+    "source": "OpenAlex"
    },
    {
-    "doi": "10.47884/jweam.v5i3pp26-34",
-    "title": "Bihar's Battle Against Flood: Unravelling the Science of Flood Forecasting and the Primacy of Multi-Source Data Integration",
+    "doi": "10.63447/jikti.v4i1.2167",
+    "title": "Sistem Peringatan Dini Banjir Berbasis Internet Of Things dengan Notifikasi Telegram pada Aliran Sungai Sekanak",
     "authors": [
-     "Vivek Kumar Singh"
+     "Rizky Syahputra",
+     "Karnadi Karnadi",
+     "Apriansyah Apriansyah"
     ],
-    "journal": "Journal of Water Engineering and Management",
-    "date": "2026-12-10",
-    "url": "https://doi.org/10.47884/jweam.v5i3pp26-34",
-    "cc_by": false,
-    "license": "",
-    "excerpt": "",
-    "source": "DOAJ"
+    "journal": "Jurnal Ilmu Komputer dan Teknologi Informasi",
+    "date": "2027-01-27",
+    "url": "https://doi.org/10.63447/jikti.v4i1.2167",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "Flooding occurring in the Sekanak River, Palembang City, is an issue that requires rapid and accurate monitoring of water levels. This study aims to design an early warning system for floods based on the Internet of Things (IoT) that can perform real-time monitoring.",
+    "source": "OpenAlex"
    },
    {
-    "doi": "10.47884/jweam.v6i1pp09-17",
-    "title": "Fluoride Contamination in Groundwater in Northern India",
+    "doi": "10.5829/ije.2027.40.02b.01",
+    "title": "Investigation on Structure and Stability of Carbon Dioxide Foam Systems for Enhanced Oil Recovery by Flooding",
     "authors": [
-     "Amartya Kumar Bhattacharya",
-     "Sumit Kumar"
+     "Valentin Morenov",
+     "K.V. Shchigolev",
+     "К. С. Купавых",
+     "P. P. Pushin"
     ],
-    "journal": "Journal of Water Engineering and Management",
-    "date": "2026-12-10",
-    "url": "https://doi.org/10.47884/jweam.v6i1pp09-17",
-    "cc_by": false,
-    "license": "",
-    "excerpt": "",
-    "source": "DOAJ"
+    "journal": "International Journal of Engineering",
+    "date": "2027-01-01",
+    "url": "https://doi.org/10.5829/ije.2027.40.02b.01",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "In enhanced oil recovery (EOR) processes, foam-forming surfactants demonstrate significant potential for thickening and increasing the viscosity of carbon dioxide (CO₂). A key objective is to develop formulations capable of generating long-lived, structurally stable foams under simulated reservoir conditions.",
+    "source": "OpenAlex"
    },
    {
-    "doi": "10.47884/jweam.v6i1pp18-26",
-    "title": "Arsenic Contamination in the Groundwater of India and Bangladesh and Green Practices in Concrete Construction incorporating Arsenic-Laden Sludge as Admixture",
+    "doi": "10.30493/das.2026.010308",
+    "title": "Assessing water-carbon tradeoffs of smart irrigation and non-conventional water sources using sensor measurements and water use information",
     "authors": [
-     "Amartya Kumar Bhattacharya",
-     "Kavish Nama",
-     "Shubham"
+     "Muhammad Rasool Al‐Kilani",
+     "Mohammad A. Okour",
+     "Qasem Abdelal",
+     "Khalid Bani‐Melhem",
+     "Rami Abu-Mousa",
+     "Temitope S. Egbebiyi"
     ],
-    "journal": "Journal of Water Engineering and Management",
-    "date": "2026-12-10",
-    "url": "https://doi.org/10.47884/jweam.v6i1pp18-26",
-    "cc_by": false,
-    "license": "",
-    "excerpt": "",
-    "source": "DOAJ"
+    "journal": "DYSONA – Applied Science",
+    "date": "2027-01-01",
+    "url": "https://doi.org/10.30493/das.2026.010308",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "The growing imperative for water conservation contrasts with a paucity of farm‑level data on the concomitant carbon implications of available management options. This work presents such insights from an agricultural compound with 30 operational plots in Mafraq, Jordan using sensor measurements, rainfall data, water use, and energy consumption information.",
+    "source": "OpenAlex"
    },
    {
-    "doi": "10.1051/epjconf/202639703013",
-    "title": "Artificial intelligence and UAV-based multimodal remote sensing for early crop water stress detection and precision irrigation: A critical review",
+    "doi": "10.30493/das.2026.010708",
+    "title": "Artificial intelligence and machine learning in agri-food systems: A comprehensive review of technological frontiers, socio-ethical barriers, and future roadmaps",
     "authors": [
-     "Es-Saber Imane",
-     "Merras Mostafa",
-     "Berrajaa Achraf",
-     "Chana Idriss"
+     "Mohsen Abbod",
+     "Naser Safaie",
+     "Safaa N. Hussein"
     ],
-    "journal": "EPJ Web of Conferences",
-    "date": "2026-12-09",
-    "url": "https://doi.org/10.1051/epjconf/202639703013",
-    "cc_by": false,
-    "license": "",
-    "excerpt": "",
-    "source": "DOAJ"
+    "journal": "DYSONA – Applied Science",
+    "date": "2027-01-01",
+    "url": "https://doi.org/10.30493/das.2026.010708",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "Economic prosperity and human health heavily depend upon a stable food supply chain in agriculture. This essential network is fortified by modern farming techniques through boosted productivity and durability. Novel approaches are necessitated by the escalating worldwide need for nutrition.",
+    "source": "OpenAlex"
    },
    {
-    "doi": "10.1039/d6ra09619k",
-    "title": "Parmelia tiliacea-derived Ag–MgO nanocomposite: a sustainable electrochemical platform for Maxilon Gold Yellow analysis in wastewater",
+    "doi": "10.30493/das.2026.011508",
+    "title": "Lysimeter-validated gene expression programming models for evapotranspiration estimation in semi-arid Syria",
     "authors": [
-     "Melike Pekin Turan",
-     "Zehra Yazan",
-     "Dilek Eskiköy Bayraktepe",
-     "Zekiye Kocakaya",
-     "Kamran Polat"
+     "Amer Qousai Aldarwish",
+     "Ruba Dahham Alsaeed",
+     "Boshra A. Khozam"
     ],
-    "journal": "RSC Advances",
-    "date": "2026-12-09",
-    "url": "https://doi.org/10.1039/d6ra09619k",
-    "cc_by": false,
-    "license": "",
-    "excerpt": "",
-    "source": "DOAJ"
+    "journal": "DYSONA – Applied Science",
+    "date": "2027-01-01",
+    "url": "https://doi.org/10.30493/das.2026.011508",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "Accurate estimation of evapotranspiration is essential for irrigation scheduling and water-balance assessment, yet physically based methods often require complete meteorological inputs that are not consistently available in data-scarce regions. This study developed locally adapted, closed-form evapotranspiration equations using Gene Expression Programming (GEP) and evaluated their performance against lysimeter measurements in the central region of Syria.",
+    "source": "OpenAlex"
    },
    {
-    "doi": "10.1080/10106049.2026.2758975",
-    "title": "Comparing Gaussian analytic hierarchy process and factorial principal component analysis-based frameworks for socio-environmental flood vulnerability assessment",
+    "doi": "10.30493/das.2026.012908",
+    "title": "Groundwater and surface water quality under urbanization pressure: A water quality index assessment in Siliguri Planning Area, India",
     "authors": [
-     "Franciele Caroline Guerra",
-     "Maria Carolina Hernandez Ribeiro",
-     "Roger Dias Gonçalves",
-     "Regina Celia de Oliveira",
-     "Eduardo Siegle",
-     "Anderson Targino da Silva Ferreira"
+     "Dipesh Roy",
+     "Deepak Kumar Mandal"
     ],
-    "journal": "Geocarto International",
-    "date": "2026-12-09",
-    "url": "https://doi.org/10.1080/10106049.2026.2758975",
-    "cc_by": false,
-    "license": "",
-    "excerpt": "",
-    "source": "DOAJ"
+    "journal": "DYSONA – Applied Science",
+    "date": "2027-01-01",
+    "url": "https://doi.org/10.30493/das.2026.012908",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "Safe drinking water and sustainable water resource management require routine evaluations of groundwater and surface water quality. Rapidly expanding urban areas depend heavily upon these crucial assessments. Consequently, the spatial distribution of water quality parameters within the Siliguri Planning Area of West Bengal, India, was evaluated in this work.",
+    "source": "OpenAlex"
    }
   ]
  }
