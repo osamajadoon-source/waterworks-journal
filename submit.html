@@ -39,7 +39,7 @@
 <div class="wrap page-header">
   <div class="kicker">Submission</div>
   <h2>Submit an Article</h2>
-  <p>Fill in your details below. You'll be sent to a secure Stripe checkout to pay the one-time publishing fee — your submission is recorded as soon as payment is confirmed.</p>
+  <p>Fill in your details below. You'll be sent to a secure Stripe checkout to pay the one-time publishing fee of <strong>50 USD</strong> — your submission is recorded as soon as payment is confirmed.</p>
 </div>
 
 <div class="wrap">
@@ -71,7 +71,7 @@
       <input type="url" id="manuscript" name="manuscript" placeholder="Google Drive / Dropbox link to your draft (Word or PDF)" required>
       <p class="form-note">Upload your draft to Drive or Dropbox, set sharing to "anyone with the link," and paste it here.</p>
 
-      <button type="submit" class="btn primary" style="margin-top: 28px;">Continue to Payment →</button>
+      <button type="submit" class="btn primary" style="margin-top: 28px;">Continue to Payment (50 USD) →</button>
       <div id="form-status"></div>
     </form>
 </div>
@@ -84,8 +84,8 @@
 </footer>
 
 <script>
-// Replace with your deployed Cloudflare Worker URL (see worker/README.md)
-const WORKER_URL = "https://waterworks-payments.YOUR-SUBDOMAIN.workers.dev";
+// Cloudflare Worker that creates the Stripe Checkout session
+const WORKER_URL = "https://waterworks-payments.osamajadoon.workers.dev";
 
 document.getElementById("submission-form").addEventListener("submit", async (e) => {
   e.preventDefault();
@@ -107,10 +107,10 @@ document.getElementById("submission-form").addEventListener("submit", async (e) 
     const { url } = await res.json();
     window.location.href = url; // redirect to Stripe Checkout
   } catch (err) {
-    statusEl.textContent = "Something went wrong — please try again or email us directly.";
+    statusEl.textContent = "Something went wrong. Please check the form and try again in a few minutes.";
     statusEl.style.color = "#B4652A";
     btn.disabled = false;
-    btn.textContent = "Continue to Payment →";
+    btn.textContent = "Continue to Payment (50 USD) →";
   }
 });
 </script>
