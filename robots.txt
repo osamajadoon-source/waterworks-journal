@@ -1,0 +1,6 @@
+# WaterWorks Journal: all search engines and AI assistants are welcome.
+User-agent: *
+Allow: /
+Disallow: /thank-you.html
+
+Sitemap: https://www.waterworksjournal.com/sitemap.xml

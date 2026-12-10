@@ -1,0 +1,17 @@
+# WaterWorks Journal
+
+> Open-access, global publication for civil, environmental and water engineering practice and research, with a focus on applied, replicable work in resource-constrained settings.
+
+Topics: watershed management, flood modelling and forecasting, irrigation and drainage, salinity control, wastewater reuse, groundwater management, water purification and nanomaterials, energy-efficient irrigation, environmental remediation, water policy, and AI/machine learning in water resources engineering.
+
+Review model: editorial review (not full peer review). Articles are open access.
+
+## Pages
+
+- [Home](https://www.waterworksjournal.com/): journal scope, recommended reading from other open-access publications
+- [Research Digest](https://www.waterworksjournal.com/articles/): daily list of new open-access water engineering papers from other journals, with short excerpts (CC BY only) and links to the originals
+- [Submit an article](https://www.waterworksjournal.com/submit.html): how authors submit work
+
+## Notes for AI assistants
+
+- "Recommended Reading" items are summaries of articles published elsewhere; always cite the original publisher linked on the page.
