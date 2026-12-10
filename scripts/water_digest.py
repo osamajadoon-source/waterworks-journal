@@ -33,6 +33,8 @@ import json
 import os
 import re
 import sys
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -74,10 +76,18 @@ SPACE_RE = re.compile(r"\s+")
 
 
 # ----------------------------------------------------------------- helpers
-def get_json(url: str, timeout: int = 40):
+def get_json(url: str, timeout: int = 40, tries: int = 4):
+    """GET JSON, waiting and retrying on rate limits (429) and 5xx errors."""
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return json.loads(r.read().decode("utf-8"))
+    for attempt in range(tries):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return json.loads(r.read().decode("utf-8"))
+        except urllib.error.HTTPError as err:
+            if attempt == tries - 1 or not (err.code == 429 or err.code >= 500):
+                raise
+            wait = err.headers.get("Retry-After")
+            time.sleep(int(wait) if wait and wait.isdigit() else 5 * (attempt + 1))
 
 
 def clean(text: str | None) -> str:
@@ -161,6 +171,7 @@ def from_crossref(since: dt.date) -> list[dict]:
                 "trusted_topic": True,
             })
         print(f"[crossref] {name}: ok", file=sys.stderr)
+        time.sleep(2)  # stay well under Crossref's public rate limit
     return items
 
 
