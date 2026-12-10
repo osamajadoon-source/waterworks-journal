@@ -64,3 +64,10 @@ worker/                Cloudflare Worker — payment backend (deployed separatel
 ## Still to do
 - Persist submissions somewhere durable (Worker currently only logs them) — options: Cloudflare D1, KV, or auto-create a GitHub Issue per submission for editor review
 - Verify the Stripe webhook signature in the Worker (currently trusts payload — fine for testing, not for production)
+
+## Daily water research digest
+`.github/workflows/water-digest.yml` runs `scripts/water_digest.py` every day (04:30 UTC) and commits new pages to `main`; Cloudflare Pages redeploys.
+- Sources (free): Crossref (MDPI *Water* + IWA journals by ISSN), DOAJ, and OpenAlex if the optional `OPENALEX_API_KEY` secret is set.
+- Copyright: every item links to the original. Abstract excerpts are shown only for CC BY / CC BY-SA articles, with credit.
+- Output: `articles/digest-YYYY-MM-DD.html`, `articles/index.html`, homepage block between `DIGEST:START/END`, `sitemap.xml`. State: `data/digests.json`, `data/digest-seen.json`.
+- Run by hand: Actions tab → "Daily water research digest" → Run workflow.

@@ -9,6 +9,7 @@ Review model: editorial review (not full peer review). Articles are open access.
 ## Pages
 
 - [Home](https://www.waterworksjournal.com/): journal scope, recommended reading from other open-access publications
+- [Research Digest](https://www.waterworksjournal.com/articles/): daily list of new open-access water engineering papers from other journals, with short excerpts (CC BY only) and links to the originals
 - [Submit an article](https://www.waterworksjournal.com/submit.html): how authors submit work
 
 ## Notes for AI assistants
