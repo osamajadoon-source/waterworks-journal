@@ -1,5 +1,202 @@
 [
  {
+  "date": "2026-12-11",
+  "items": [
+   {
+    "doi": "10.52293/wes.1206.1115",
+    "title": "Analysis of Spatio-temporal variability of rainfall and temperature in southern Kaduna region, Nigeria: implication for water availability",
+    "authors": [
+     "Ezra Lekwot Vivan"
+    ],
+    "journal": "Water and Environmental Sustainability",
+    "date": "2027-06-30",
+    "url": "https://doi.org/10.52293/wes.1206.1115",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "This study investigated the spatio-temporal variability of rainfall and temperature in the Southern Kaduna Region over the 20-year period from 2001 to 2020 using the Mann-Kendall model and how it affects surface and groundwater recharge for various uses in the region Data sourced from the National Aeronautics Space Administration (NASA) and the Nigerian Meteorological Agency (NiMet) included monthly minimum/maximum temperature…",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.52293/wes.1206.1114",
+    "title": "Graphene-Derived Nanomaterials for Wastewater Treatment: Bridging Laboratory Performance and Practical Feasibility",
+    "authors": [
+     "Sonali Bhatt"
+    ],
+    "journal": "Water and Environmental Sustainability",
+    "date": "2027-06-30",
+    "url": "https://doi.org/10.52293/wes.1206.1114",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "Rapid industrialization and urbanization have increased the discharge of complex pollutants into aquatic systems, posing significant environmental and public health challenges. Conventional wastewater treatment technologies often fail to remove trace contaminants such as pharmaceuticals, heavy metals, and emerging organic compounds.",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.52293/wes.1206.1100",
+    "title": "Framework for Sustainable Water Management in Some Selected States in Northern Nigeria",
+    "authors": [
+     "Ali Bakari"
+    ],
+    "journal": "Water and Environmental Sustainability",
+    "date": "2027-03-30",
+    "url": "https://doi.org/10.52293/wes.1206.1100",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "Both groundwater and surface water are the most reliable sources for domestic, agricultural, and industrial use in Nigeria. However, they face increasing pressure from above-ground human activities, such as uncontrolled urbanization, continuous waste disposal, and poor land-use management.",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.52293/wes.1206.1146",
+    "title": "Analysis of Groundwater Vulnerability to Underground Petroleum Tank Leakages: Hydrogeological Risk Assessment, Residents' Knowledge, Attitudes and Practices on Associated Health Risks in Abeokuta Urban, Nigeria",
+    "authors": [
+     "Afeez Ayoade Adegbite"
+    ],
+    "journal": "Water and Environmental Sustainability",
+    "date": "2027-03-30",
+    "url": "https://doi.org/10.52293/wes.1206.1146",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "This study analyzed groundwater vulnerability to underground petroleum storage tank (UPST) leakages and assessed residents' knowledge, attitudes, and practices (KAP) regarding associated health risks in Abeokuta Urban, Nigeria. A mixed-methods design integrated hydrogeological vulnerability assessment with a household KAP survey.",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.5829/ije.2027.40.04a.05",
+    "title": "Adsorption Performance of Cationic and Anionic Dyes Using a UiO-66COOH@GO Composite: Synergistic and Competing Effects in Multicomponent Adsorption",
+    "authors": [
+     "Negar Ghasemi Chepi",
+     "Ali Asghar Ghoreyshi",
+     "Maryam Nikzad"
+    ],
+    "journal": "International Journal of Engineering",
+    "date": "2027-01-01",
+    "url": "https://doi.org/10.5829/ije.2027.40.04a.05",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "The discharge of dye-contaminated wastewater poses a serious environmental challenge because of the persistence and toxicity of synthetic dyes. A UiO-66COOH@GO composite was synthesized by grafting graphene oxide onto solvothermally prepared UiO-66COOH at an optimized ratio and characterized by FESEM, BET, FTIR, TGA, and elemental analyses.",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.1039/d6cc06834k",
+    "title": "Polyamide reverse osmosis membranes are less crosslinked than previously thought",
+    "authors": [
+     "Subhamoy Mahajan",
+     "Ying Li"
+    ],
+    "journal": "ChemRxiv",
+    "date": "2027-01-01",
+    "url": "https://doi.org/10.1039/d6cc06834k",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "Polyamide membranes are central to industrial separations, including desalination and water treatment. They are typically described as comprising crosslinked and linear units. Molecular dynamics simulations and topological analysis find branched units to be similar to or more prevalent than crosslinked units, and ignoring them can mischaracterize polyamide membranes.",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.35870/jtik.v11i1.7838",
+    "title": "Rancang Bangun Sistem Irigasi Otomatis Berbasis Jaringan Sensor Nirkabel dan Monitoring Web Laravel",
+    "authors": [
+     "Ilham Padia",
+     "Risan Fathan",
+     "Muhammad Irzi Suryanto Putra",
+     "Muhammad Nizar",
+     "Ade Rukmana",
+     "Sipa Nurpadillah"
+    ],
+    "journal": "Jurnal JTIK (Jurnal Teknologi Informasi dan Komunikasi)",
+    "date": "2027-01-01",
+    "url": "https://doi.org/10.35870/jtik.v11i1.7838",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "Conventional irrigation often triggers water waste or crop failure due to inaccurate manual scheduling. This study aims to design, implement, and evaluate a web-based smart irrigation system prototype to optimize water management using Wireless Sensor Networks (WSN).",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.35870/jtik.v11i1.7526",
+    "title": "Analisis Perbandingan Algoritma Naïve Bayes dan Support Vector Machine dalam Klasifikasi Opini dan Fakta pada Berita Banjir Sumatera",
+    "authors": [
+     "Dessy Natalia Reba",
+     "Lilis Indrayani",
+     "Christian Dwi Suhendra"
+    ],
+    "journal": "Jurnal JTIK (Jurnal Teknologi Informasi dan Komunikasi)",
+    "date": "2027-01-01",
+    "url": "https://doi.org/10.35870/jtik.v11i1.7526",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "The rapid growth of online media has accelerated the dissemination of information related to flood disasters, creating the need for an automatic method to classify news into factual and opinion categories.",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.1039/d6va00183a",
+    "title": "Mitigation measures for bromate formation during wastewater ozonation and impact on micropollutant elimination",
+    "authors": [
+     "Kevin Fabián Guerrero-Granados",
+     "Damian Schomers",
+     "Jan Mante",
+     "Mareike Kolkmann",
+     "Andrea Boergers",
+     "Stefan Panglisch"
+    ],
+    "journal": "Environmental Science Advances",
+    "date": "2027-01-01",
+    "url": "https://doi.org/10.1039/d6va00183a",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "Evaluation of chemical mitigation strategies and serial ozone dosing to reduce bromate formation during wastewater ozonation. Results demonstrate substantial bromate reduction while maintaining micropollutant elimination efficiency, particularly under bromide-rich conditions.",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.54216/jisiot.190105",
+    "title": "Comprehensive Review of IoT-based Smart Agriculture: Technologies, Applications and Barriers",
+    "authors": [
+     "Tesfaye Adisu Tarekegn",
+     "Ashenafi Bekele Gutema",
+     "Taye Girma Debelee"
+    ],
+    "journal": "Journal of Intelligent Systems and Internet of Things",
+    "date": "2027-01-01",
+    "url": "https://doi.org/10.54216/jisiot.190105",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "The integration of Internet of Things (IoT) into agriculture is increasingly transforming conventional farming practices into intelligent, connected, and data-driven systems, offering opportunities to enhance productivity, and resource-use-efficiency and promote sustainable food security.",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.1039/d6ey00075d",
+    "title": "Spatially resolved analysis of active regions and dynamic morphological evolution in sputtered Cu gas diffusion electrodes for CO 2 electroreduction",
+    "authors": [
+     "Naoto Fukatani",
+     "Daiko Takamatsu",
+     "Kakuro Hirai",
+     "Shin Yabuuchi",
+     "Koichi Watanabe",
+     "Kazuhide Kamiya"
+    ],
+    "journal": "EES Catalysis",
+    "date": "2027-01-01",
+    "url": "https://doi.org/10.1039/d6ey00075d",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "Spatially resolved Cu contributions to C 2+ formation and dynamic Cu redistribution reveal how catalyst location and flooding affect CO 2 reduction in gas diffusion electrodes.",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.4314/just.v45i1.5",
+    "title": "Evaluation of the Groundwater Potential and Its Implications on Climate: Case Study of Ilorin and Its Adjoining Areas, Central Nigeria",
+    "authors": [
+     "Kehinde Olawuyi",
+     "Solomon Aina",
+     "Jeremiah Ibiwoye"
+    ],
+    "journal": "Journal of Science and Technology (Ghana)",
+    "date": "2027-01-01",
+    "url": "https://doi.org/10.4314/just.v45i1.5",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "Borehole lithologic logs, Schlumberger Vertical Electrical Soundings (VES) as well as pumping test data been used to investigate the aquifer parameters of the underground system in Ilorin and adjoining areas.",
+    "source": "OpenAlex"
+   }
+  ]
+ },
+ {
   "date": "2026-12-10",
   "items": [
    {
