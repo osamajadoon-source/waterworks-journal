@@ -1,5 +1,206 @@
 [
  {
+  "date": "2026-12-12",
+  "items": [
+   {
+    "doi": "10.52293/wes.1206.1103",
+    "title": "Leachate-Induced Groundwater Contamination Near the Pugu Kinyamwezi Dumpsite, Dar es Salaam, Tanzania: Hadrochemical Facies and Pollution Risks",
+    "authors": [
+     "Leopord Sibomana Leonard"
+    ],
+    "journal": "Water and Environmental Sustainability",
+    "date": "2027-03-30",
+    "url": "https://doi.org/10.52293/wes.1206.1103",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "This study assessed the impact of leachate induced groundwater contamination near the Pugu Kinyamwezi dumpsite and associated pollution risks - the region's largest dumpsite by landmass and waste volume. Groundwater samples were collected from ten stations around the dumpsite, including one control station, with physicochemical parameters analyzed at Ardhi University’s Environmental Engineering Laboratory.",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.1039/d6na00910g",
+    "title": "A triazine-functionalized chitosan/rice husk-IRMOF-3 nanocomposite as a sustainable bio-adsorbent for amoxicillin removal",
+    "authors": [
+     "Mahtab Yaghubzadeh",
+     "Sedigheh Alavinia",
+     "Farhad Shirini",
+     "Hasan Tajik"
+    ],
+    "journal": "Nanoscale Advances",
+    "date": "2027-01-01",
+    "url": "https://doi.org/10.1039/d6na00910g",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "Transforming agricultural residues into high-performance functional materials is a crucial aspect of sustainable development and the circular bioeconomy. In this study, agricultural rice husk waste was valorized to fabricate a novel bio-based nanocomposite (CS-TA@RH-IRMOF-3) for the efficient remediation of amoxicillin (AMX) from aqueous media.",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.1039/d6ra06524d",
+    "title": "Nanoarchitectonic engineering of a hierarchical cellulose/UiO-66 metal–organic framework/TpPa-2 covalent organic framework hybrid for highly efficient methylene blue remediation",
+    "authors": [
+     "Merfat S. Al‐Sharif",
+     "Nuha Y. Elamin",
+     "Mohamed Hemdan",
+     "Mahmoud Fathy Mubarak"
+    ],
+    "journal": "RSC Advances",
+    "date": "2027-01-01",
+    "url": "https://doi.org/10.1039/d6ra06524d",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "The persistent discharge of dye-containing industrial wastewater into natural water bodies represents a critical environmental concern because synthetic colorants exhibit high chemical stability, limited biodegradability, and considerable toxicity, enabling their prolonged persistence in aquatic ecosystems.",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.1039/d6ra09601h",
+    "title": "Effect of O- and N-containing building blocks on the porosity and antibiotic adsorption of hypercrosslinked polymers",
+    "authors": [
+     "Anuj Rawat",
+     "Tushar Sharma",
+     "Rituporn Gogoi"
+    ],
+    "journal": "RSC Advances",
+    "date": "2027-01-01",
+    "url": "https://doi.org/10.1039/d6ra09601h",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "Antibiotic contamination of water threatens aquatic ecosystems and fosters antimicrobial resistance, highlighting the need for efficient adsorbents. Herein, three hypercrosslinked polymers (HCPs), Poly-DPB, Poly-DPDA, and Poly-DPB-DPDA, were synthesized from 1,4-diphenoxybenzene (DPB), N,N-diphenyl-p-phenylenediamine (DPDA), and their equimolar mixture, respectively, using formaldehyde dimethyl acetal as the crosslinker and anhydrous FeCl3 as the catalyst.",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.1039/d6ra08853h",
+    "title": "Spatiotemporal distribution of microplastics in sediment, water, and fish along the Bahir Dar shore of Lake Tana, Ethiopia",
+    "authors": [
+     "Asnakew Baye Workie",
+     "Michael Girimay Geberemedhine",
+     "Tadele Assefa Aragaw"
+    ],
+    "journal": "RSC Advances",
+    "date": "2027-01-01",
+    "url": "https://doi.org/10.1039/d6ra08853h",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "Microplastic (MP) pollution is a growing concern across environmental, socioeconomic, and human health dimensions, yet information on their presence, distribution, and impacts in Ethiopian lakes remains scarce. This study investigated the spatiotemporal distribution and characteristics of microplastics (MPs) in sediment, water, and three edible fish species along the Bahir Dar shore of Lake Tana during the wet and dry seasons.",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.1590/2236-9996.2027-6868740-en",
+    "title": "Urbanization, hydraulic infrastructure, and flood risk: a discussion of recent theoretical approaches",
+    "authors": [
+     "Diego Ríos",
+     "Fernando Williams",
+     "Dániel Kozák"
+    ],
+    "journal": "Cadernos Metrópole",
+    "date": "2027-01-01",
+    "url": "https://doi.org/10.1590/2236-9996.2027-6868740-en",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "Resumo Este artigo revisa as perspectivas teóricas e metodológicas acerca das relações entre urbanização, infraestruturas hidráulicas e risco de inundações no contexto das mudanças climáticas. Nesse sentido, assume que tais elementos são coproduzidos e, portanto, interdependentes.",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.1590/1983-40632027v5786997",
+    "title": "Silicon and calcium oxide particle films modulate photochemical performance and stress responses in ‘Mini Jack’ pumpkin under water deficit",
+    "authors": [
+     "Genilza Almeida da Graça",
+     "João Pedro Ferreira Barbosa",
+     "Wendel de Melo Massaranduba",
+     "Aline de Almeida Vasconcelos",
+     "Marcelo Augusto Gutiérrez Carnelossi",
+     "Steven A. Sargent"
+    ],
+    "journal": "Pesquisa Agropecuária Tropical",
+    "date": "2027-01-01",
+    "url": "https://doi.org/10.1590/1983-40632027v5786997",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "Water-deficit stress is one of the major environmental constraints. This study aimed to evaluate the effects of silicon and calcium oxide-based particle films, applied individually or in combination, on the physiological and biochemical responses of ‘Mini Jack’ pumpkin plants under water-deficit conditions.",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.57647/jrs.2026.1604.30",
+    "title": "Phytoremediation Potential of (Glycyrrhiza glabra L.) in Soil Contaminated with Cadmium and Lead",
+    "authors": [
+     "Moghiminejad Firoozeh",
+     "Ali Tavili",
+     "Mohamad Jafari",
+     "Yaser Ghasemi Aryan",
+     "Shirvany Anoshirvan",
+     "Mohammad Ali Zare Chahoki"
+    ],
+    "journal": "Journal of rangeland science.",
+    "date": "2026-12-31",
+    "url": "https://doi.org/10.57647/jrs.2026.1604.30",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "The present study aimed to evaluate the phytoremediation potential of Glycyrrhiza glabra L. in soil contaminated with cadmium (Cd) and lead (Pb ²⁺) at various concentrations, including cadmium levels of 0, 10, 20, 40, 80, and 160 mg kg⁻¹, and lead levels of 0, 50, 100, 200, 400, and 800 mg kg⁻¹.",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.30892/gtg.68448-1929",
+    "title": "DELINEATION OF AGRICULTURAL FIELD BOUNDARIES USING MACHINE LEARNING: BASED ON THE CASE OF THE ZHETYSAI DISTRICT, KAZAKHSTAN",
+    "authors": [
+     "Gulbanu Alimbekova",
+     "Kulyash Duisenbaevna KAIMULDINOVA",
+     "Zhanerke M. SHARAPKHANOVA"
+    ],
+    "journal": "GeoJournal of Tourism and Geosites",
+    "date": "2026-12-31",
+    "url": "https://doi.org/10.30892/gtg.68448-1929",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "Accurate delineation of agricultural field boundaries is essential for agro-production monitoring, irrigation management, and sustainable land use planning. Manual digitization is labour-intensive and poorly scalable, while conventional segmentation algorithms are sensitive to spectral heterogeneity and weak inter-field contrast.",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.5281/zenodo.25049511",
+    "title": "GEO 4.0: A New Paradigm in Geographical Science",
+    "authors": [
+     "Atul Mohanrao Jethe"
+    ],
+    "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+    "date": "2026-12-31",
+    "url": "https://doi.org/10.5281/zenodo.25049511",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "Geographical science is entering a period of substantial methodological transformation characterised by the increasing integration of Earth observation, geospatial technologies, computational intelligence and interdisciplinary environmental investigation.",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.24057/2071-9388-2025-3768",
+    "title": "Soil Erosion Versus Soil Retention Capacity: An Impact Assessment Of Regulating Ecosystem Service Provision In Iran",
+    "authors": [
+     "Kazem Nosrati",
+     "Alireza Salehipour Milani",
+     "Mostafa Keshtkar",
+     "Somaiyeh Khaleghi",
+     "Adrian L. Collins"
+    ],
+    "journal": "GEOGRAPHY ENVIRONMENT SUSTAINABILITY",
+    "date": "2026-12-30",
+    "url": "https://doi.org/10.24057/2071-9388-2025-3768",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "The objective of this study was to determine the impact of erosion on soil retention as an ecosystem service and its relationship with soil quality in a mountainous catchment in Iran.",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.6026/973206300229131",
+    "title": "In vitro comparative assessment of photodynamic therapy using photosensitiser or Curcuma longa versus sodium hypochlorite against drug-resistant bacteria",
+    "authors": [
+     "K. Ravi"
+    ],
+    "journal": "Bioinformation",
+    "date": "2026-12-30",
+    "url": "https://doi.org/10.6026/973206300229131",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "Persistent microbial infection, particularly by Enterococcus faecalis, remains a major challenge in endodontics due to its ability to survive within the root canal system, highlighting the need for effective alternative disinfection methods.",
+    "source": "OpenAlex"
+   }
+  ]
+ },
+ {
   "date": "2026-12-11",
   "items": [
    {
