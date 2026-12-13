@@ -1,5 +1,201 @@
 [
  {
+  "date": "2026-12-13",
+  "items": [
+   {
+    "doi": "10.6026/973206300229088",
+    "title": "Evaluation of passive ultrasonic irrigation versus laser-activated irrigation on microbial reduction in endodontic-periodontal lesions",
+    "authors": [
+     "Anant Raghav Sharma"
+    ],
+    "journal": "Bioinformation",
+    "date": "2026-12-30",
+    "url": "https://doi.org/10.6026/973206300229088",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "Effective root canal disinfection is essential for managing endodontic-periodontal lesions and reducing microbial persistence. Therefore, it is of interest to compare the microbial reduction achieved by passive ultrasonic irrigation (PUI) and laser-activated irrigation (LAI).",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.66710/ijersem.v2i12.1",
+    "title": "AgriWater AI: A Water-Feasibility-Aware Decision Support System for Crop Recommendation, Irrigation Scheduling, and Canal Water Allocation",
+    "authors": [
+     "D. Janani",
+     "Bunapalli Rohan",
+     "Peddireddy Pavan Kumar Reddy",
+     "B Bharath",
+     "Yanadannagari Seenu",
+     "Katari Someshwar"
+    ],
+    "journal": "International Journal of Emerging Research in Science Engineering and Management",
+    "date": "2026-12-30",
+    "url": "https://doi.org/10.66710/ijersem.v2i12.1",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "Standard crop recommendation models typically map soil nutrient levels and weather parameters directly to a target crop without verifying whether sufficient water is available to sustain cultivation through harvest. This paper, presents the AgriWater AI, an integrated decision support system designed for canal-command agriculture that unifies crop selection, irrigation scheduling, and canal-level water distribution.",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.58477/ebima.v5i2.566",
+    "title": "Analisis Perbedaan Abnormal Return Saham Sektor Pertambangan, Perkebunan, dan Kehutanan Sebelum dan Sesudah Banjir Dan Longsor Sumatera 2025",
+    "authors": [
+     "Pipit Damayanti",
+     "Nugraeni"
+    ],
+    "journal": "Jurnal Ekonomi Bisnis Manajemen dan Akuntansi",
+    "date": "2026-12-30",
+    "url": "https://doi.org/10.58477/ebima.v5i2.566",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "Natural disasters may affect capital markets, with responses varying across sectors. Objective: This study analyzes Average Abnormal Return (AAR) in mining, plantation, and forestry stocks around the 2025 Sumatra floods and landslides and compares pre-event and post-event AAR.",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.5281/zenodo.19676066",
+    "title": "Installation and Maintenance of Micro Irrigation Systems",
+    "authors": [
+     "Mithlesh Kumar Jha, Sudhanshu, Ankit Tiwari, Abhishek Kumar Mishra, Ashish Kumar Pandey, Mamta Tripathi, CM Tripathi, Rahul Shukla, Vaishnavi Tiwari"
+    ],
+    "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+    "date": "2026-12-21",
+    "url": "https://doi.org/10.5281/zenodo.19676066",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "Micro irrigation systems such as drip irrigation and sprinkler irrigation have emerged as efficient technologies for improving water use efficiency and enhancing crop productivity, particularly in water-scarce regions. The installation and proper maintenance of these systems play a critical role in ensuring their effectiveness and sustainability.",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.69023/fmpp9k23",
+    "title": "CLIMATE VULNERABILITY AND INSURANCE PENETRATION: ANALYZING THE PROTECTION GAP IN KERALA'S RESIDENTIAL SECTOR AGAINST FLOOD AND LANDSLIDE RISKS",
+    "authors": [
+     "Susmin James",
+     "S. Kavitha"
+    ],
+    "journal": "EPH - International Journal of Business & Management Science",
+    "date": "2026-12-18",
+    "url": "https://doi.org/10.69023/fmpp9k23",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "The paper looks at the reasons behind low disaster insurance demand among householders in Kerala, India, which is very prone to flood and landslide. Data were collected from 384 respondents using cross sectional survey design and analysed using Exploratory Factor Analysis (EFA), Multiple Linear Regression (MLR) and one way Analysis of Variance (ANOVA) with emphasis on the latter.",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.36828/newvistas.483",
+    "title": "Earth Observation for Urban Resilience: Nature-Based Solutions Under Infrastructure and Climate Pressure",
+    "authors": [
+     "Suman Kumari"
+    ],
+    "journal": "New Vistas",
+    "date": "2026-12-18",
+    "url": "https://doi.org/10.36828/newvistas.483",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "This is an accepted article with a DOI pre-assigned that is not yet published. Ramsar sites represent wetlands of international importance under Ramsar Convention. They function as nature-based solutions (NbS) that provide essential ecosystem services including flood regulation, carbon sequestration, water treatment, and biodiversity conservation.",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.36828/newvistas.495",
+    "title": "Poster; Urban Flood Risk Management and Transport Resilience Planning Using a Coupled Agent-Based and Hydrodynamic Modelling Framework",
+    "authors": [
+     "Saeid Najjarghabel"
+    ],
+    "journal": "New Vistas",
+    "date": "2026-12-18",
+    "url": "https://doi.org/10.36828/newvistas.495",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "This is an accepted article with a DOI pre-assigned that is not yet published. This study aims to enhance urban flood risk assessment by integrating behavioural dynamics and road network performance into a unified modelling framework.",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.20874/2071-0437-2026-75-4-8",
+    "title": "The Volodimirovsky excavation in Tobolsk",
+    "authors": [
+     "O.M. Anoshko",
+     "V.A. Zakh"
+    ],
+    "journal": "Vestnik arheologii, antropologii i ètnografii",
+    "date": "2026-12-15",
+    "url": "https://doi.org/10.20874/2071-0437-2026-75-4-8",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "This publication continues a series of articles dedicated to introducing into scholarly circulation the materials obtained during the archaeological investigation of the cultural layer of the first Russian provincial town of Siberia.",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.37905/geojpg.v5i2.42830",
+    "title": "Karakteristik Akuifer Air Tanah Berdasarkan Metode Geolistrik VES di Daerah Botumoputi, Kecamatan Tibawa, Kabupaten Gorontalo",
+    "authors": [
+     "Alif Rahmat Sandhi",
+     "Ahmad Zainuri",
+     "Ninasafitri Ninasafitri"
+    ],
+    "journal": "Geosfera Jurnal Penelitian Geografi",
+    "date": "2026-12-15",
+    "url": "https://doi.org/10.37905/geojpg.v5i2.42830",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "Groundwater occurrence and distribution are influenced by geomorphological characteristics, lithology, and subsurface layering. This study aims to identify local geological conditions and characterize subsurface layers with potential aquifer properties in Botumoputi Village, Tibawa District, Gorontalo Regency.",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.17707/agricultforest.72.4.18",
+    "title": "EFFECT OF DIFFERENT IRRIGATION REGIMES ON SOIL MOISTURE DYNAMICS, EVAPOTRANSPIRATION AND WATER USE EFFICIENCY IN A PEAR (Pyrus communis L.) ORCHARD",
+    "authors": [
+     "Stojanche Nechkovski",
+     "Vjekoslav Tanaskovik",
+     "Ordan Chukaliev",
+     "Tatjana Mitkova"
+    ],
+    "journal": "The Journal Agriculture and Forestry",
+    "date": "2026-12-15",
+    "url": "https://doi.org/10.17707/agricultforest.72.4.18",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "Efficient irrigation management is increasingly important for maintaining fruit production under climate change and increasing water scarcity in North Macedonia. This study investigated the effects of three drip irrigation regimes on soil water content, evapotranspiration, yield and water use efficiency in a pear orchard (cv.",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.3390/w18243125",
+    "title": "From Territorial Evidence to Proposed Water Management Measures: Applying the Water-Important SocioEcological Systems (WISe) Framework in Two Areas of the Colombian Amazon",
+    "authors": [
+     "Sonia Margarita Triviño Arango",
+     "Alejandro Figueroa-Benitez",
+     "Lina María López Roa",
+     "Juan Fernando Arango-Sánchez",
+     "Mónica Andrea Vásquez Piñeros",
+     "Luis Fernando García"
+    ],
+    "journal": "Water",
+    "date": "2026-12-11",
+    "url": "https://doi.org/10.3390/w18243125",
+    "cc_by": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/ https://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "Water management deals with biophysical processes and with the plural ways in which people understand and live with water. The Water-Important SocioEcological Systems (WISe) framework, grounded in political ontology and hydrosocial territories, was proposed to hold both together.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.3390/w18243122",
+    "title": "Assessing Environmental Impacts of Reservoir Dam Retirement: A Before–After Scenario Comparison Approach",
+    "authors": [
+     "Wei Ge",
+     "Menglu Xia",
+     "Hexiang Zhang",
+     "Yushan Xin",
+     "Chaolin Wang",
+     "Bo Wang"
+    ],
+    "journal": "Water",
+    "date": "2026-12-11",
+    "url": "https://doi.org/10.3390/w18243122",
+    "cc_by": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/ https://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "Numerous reservoirs worldwide provide critical services in flood control, water supply, and hydropower generation. However, many are deteriorating in function, safety, and ecological performance, rendering decommissioning a rational option in their life-cycle management.",
+    "source": "Crossref"
+   }
+  ]
+ },
+ {
   "date": "2026-12-12",
   "items": [
    {
