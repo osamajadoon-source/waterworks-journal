@@ -1,5 +1,201 @@
 [
  {
+  "date": "2026-12-14",
+  "items": [
+   {
+    "doi": "10.3390/w18243149",
+    "title": "Novel Modelling of the Nile River Basin Water Resources Under the Impact of Climate Change",
+    "authors": [
+     "Mohamed El-Sayed El-Mahdy",
+     "Medhat Mahrous",
+     "Fawzia Ibraheem Moursy",
+     "Salwa Abo-Elella"
+    ],
+    "journal": "Water",
+    "date": "2026-12-14",
+    "url": "https://doi.org/10.3390/w18243149",
+    "cc_by": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/ https://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "The hydrological cycle is significantly impacted by climate change, which modifies the temporal and spatial distribution of water supplies. With a focus on their possible effects on streamflow in the Nile River Basin, this study examines trends in annual precipitation as well as mean maximum and minimum temperatures.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.3390/w18243143",
+    "title": "Regional Climate Change in Intra-Annual Precipitation Characteristics in a Southern Chinese Province",
+    "authors": [
+     "Hongjun Fu",
+     "Sirui Ye",
+     "Jiana Hong",
+     "Zhi Li",
+     "Senfeng Liu",
+     "Yinglin Hou"
+    ],
+    "journal": "Water",
+    "date": "2026-12-14",
+    "url": "https://doi.org/10.3390/w18243143",
+    "cc_by": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/ https://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "Against global warming, intra-annual precipitation features in monsoon regions have changed markedly, challenging regional water security and disaster resilience.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.3390/w18243141",
+    "title": "Mitigating Methane and Sulfide Production in Sewer Sediments via Quorum Sensing Interference",
+    "authors": [
+     "Zheng Li",
+     "Xingjie Wei",
+     "Shaohui Zhang"
+    ],
+    "journal": "Water",
+    "date": "2026-12-14",
+    "url": "https://doi.org/10.3390/w18243141",
+    "cc_by": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/ https://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "The production of methane and sulfide in sewer sediments contributes to insufficient organics supply of downstream nitrogen removal, greenhouse gas emissions, odor, corrosion, and operational risks. This study investigated their mitigation through quorum-sensing (QS) interference.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.3390/w18243148",
+    "title": "Information-Flow Estimates of Precipitation–Soil Moisture–Runoff Coupling in Northwestern China",
+    "authors": [
+     "Wei Fang",
+     "Ying Pang",
+     "Kun Ren",
+     "Xinyi Lei",
+     "Zixuan Wang"
+    ],
+    "journal": "Water",
+    "date": "2026-12-14",
+    "url": "https://doi.org/10.3390/w18243148",
+    "cc_by": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/ https://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "Precipitation, soil moisture and runoff are linked through water input, storage and release. However, estimating the precipitation–runoff and soil moisture–runoff relationships separately can obscure variation shared by precipitation and soil moisture.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.2166/wh.2026.202",
+    "title": "Kinetic analysis of disinfection by-products from algal organic matter in Microcystis aeruginosa",
+    "authors": [
+     "Kai Zhang",
+     "Xiangyang Huang"
+    ],
+    "journal": "Journal of Water and Health",
+    "date": "2026-12-11",
+    "url": "https://doi.org/10.2166/wh.2026.202",
+    "cc_by": true,
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "This graphical abstract illustrates the formation pathway and kinetics of disinfection by-products (DBPs) from Microcystis aeruginosa. The flowchart begins with algal organic matter (AOM), which is separated into extracellular (EOM) and intracellular (IOM) organic matter, and further fractionated into hydrophilic (HPI) and hydrophobic (HPO) components.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.2166/wcc.2026.213",
+    "title": "Evaluating the spatiotemporal characteristics of meteorological drought in northern Ghana using SPI and RDI",
+    "authors": [
+     "Theophilus Francis Kofitio",
+     "Evans Asenso",
+     "Peace Korshiwor Amoatey"
+    ],
+    "journal": "Journal of Water and Climate Change",
+    "date": "2026-12-11",
+    "url": "https://doi.org/10.2166/wcc.2026.213",
+    "cc_by": true,
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "Four-panel infographic for northern Ghana drought. (a) Thermal-driven analysis, diagram comparing SPI vs RDI with precipitation and potential evapotranspiration. RDI line shows deeper drought. (b) Hazard migration, map of northern Ghana 2025-2050 with hazard increasing in the northeast.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.2166/wcc.2026.153",
+    "title": "Intensification of temperature-driven droughts in the Euphrates-Tigris River Basin: a 40-year comparative analysis of SPI and SPEI (1984–2024)",
+    "authors": [
+     "İbrahim İskender Soyaslan"
+    ],
+    "journal": "Journal of Water and Climate Change",
+    "date": "2026-12-11",
+    "url": "https://doi.org/10.2166/wcc.2026.153",
+    "cc_by": true,
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "Three-panel summary showing the Euphrates-Tigris Basin topography, 1984–2024 SPI versus SPEI time series across four timescales, and a spatial map highlighting severe downstream drying trends in Iraq and Syria. Transboundary water systems, such as the Euphrates–Tigris River Basin, are essential for water and food security in the Middle East.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.1016/j.htopen.2026.100102",
+    "title": "Changing rainfall concentration, seasonality, and wet-dry spell persistence in Bangladesh (1984–2023)",
+    "authors": [
+     "Md Abrarul Hoque"
+    ],
+    "journal": "H2Open Journal",
+    "date": "2027-02",
+    "url": "https://doi.org/10.1016/j.htopen.2026.100102",
+    "cc_by": true,
+    "license": "https://www.elsevier.com/tdm/userlicense/1.0/ https://www.elsevier.com/legal/tdmrep-license http://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.1016/j.htopen.2026.100107",
+    "title": "Hydrological processes and sediment dynamics in high-elevation Sino-Nepal Trans-Himalayan Basin",
+    "authors": [
+     "Dharmendra Prakash Rajbhandari",
+     "Deepak Aryal"
+    ],
+    "journal": "H2Open Journal",
+    "date": "2027-02",
+    "url": "https://doi.org/10.1016/j.htopen.2026.100107",
+    "cc_by": true,
+    "license": "https://www.elsevier.com/tdm/userlicense/1.0/ https://www.elsevier.com/legal/tdmrep-license http://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.48309/ajca.2027.548693.1936",
+    "title": "Ultrafiltration Advancement: Modified Polyethersulfone Membranes Using Limnocharis flava-Derived Nanocellulose and Graphene Oxide for Wastewater Treatment",
+    "authors": [
+     "Fathul Bashair",
+     "Sri Aprilia",
+     "Adisalamun",
+     "Ika Zuwanna"
+    ],
+    "journal": "Advanced Journal of Chemistry-Section A",
+    "date": "2027-01-01",
+    "url": "https://doi.org/10.48309/ajca.2027.548693.1936",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.30501/jree.2027.245197",
+    "title": "Sustainable Waste-to-Energy and Water Production Through Hybrid Solar–Biomass Multi-Generation and Desalination: A 4E Assessment Across Diverse Climatic Regions for Urban Resilience",
+    "authors": [
+     "Shervin Ahmadi Lashkenari",
+     "Aslan Gholami",
+     "Mohammad Ameri"
+    ],
+    "journal": "Journal of Renewable Energy and Environment",
+    "date": "2027-01-01",
+    "url": "https://doi.org/10.30501/jree.2027.245197",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.22059/ijhst.2025.393933.1070",
+    "title": "On-Farm Participatory Evaluation and Demonstration of Improved Shallot Varieties under Supplementary Irrigation",
+    "authors": [
+     "Melaku Asresu"
+    ],
+    "journal": "International Journal of Horticultural Science and Technology",
+    "date": "2027-01-01",
+    "url": "https://doi.org/10.22059/ijhst.2025.393933.1070",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "",
+    "source": "OpenAlex"
+   }
+  ]
+ },
+ {
   "date": "2026-12-13",
   "items": [
    {
