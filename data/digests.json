@@ -1,5 +1,218 @@
 [
  {
+  "date": "2026-12-16",
+  "items": [
+   {
+    "doi": "10.1039/d6ra10186k",
+    "title": "Sustainable development of an almond shell/PVA–PVP/bentonite nanocomposite for efficient removal of Pb(ii), Cd(ii), and Ni(ii) from wastewater",
+    "authors": [
+     "Sara Faramarziyan",
+     "Seyed Aboutaleb Mousavi Parsa",
+     "Zafar Namaziyan"
+    ],
+    "journal": "RSC Advances",
+    "date": "2027-01-01",
+    "url": "https://doi.org/10.1039/d6ra10186k",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "An almond shell/PVA–PVP/bentonite nanocomposite was developed as a reusable adsorbent for the removal of Pb(ii), Cd(ii), and Ni(ii) from aqueous solutions, with optimized adsorption performance and good regeneration capability.",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.1515/jwl-2026-0147",
+    "title": "Multilingual media languaging as ecological practice in Morocco: water, land, and livelihood in digital media",
+    "authors": [
+     "Mohamed Mliless",
+     "Hicham Laabidi",
+     "Zayneb Saadallah",
+     "El Mehdi El Madani"
+    ],
+    "journal": "Journal of World Languages",
+    "date": "2026-12-16",
+    "url": "https://doi.org/10.1515/jwl-2026-0147",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "In Morocco, water scarcity, land degradation, and fragile livelihoods have become part of everyday life and are increasingly discussed in digital media. Drawing on naturalised ecolinguistics, this study examines Moroccan media languaging as an ecological practice, a multilingual and multimodal activity unfolding across several timescales through which media display and consolidate a largely implicit vision of water, land, and livelihood.",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.3390/w18243164",
+    "title": "Multispectral Reflectance Obtained by Remotely Piloted Aircraft as an Indicator of Suspended Sediment Concentration at a River Section",
+    "authors": [
+     "Rhavel Salviano Dias Paulista",
+     "Daniela Castagna",
+     "Célio Jacinto da Silva",
+     "Daniel Carneiro de Abreu",
+     "João Gabriel Ribeiro Damian",
+     "Marcelo Sarcadi Biudes"
+    ],
+    "journal": "Water",
+    "date": "2026-12-15",
+    "url": "https://doi.org/10.3390/w18243164",
+    "cc_by": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/ https://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "Monitoring suspended sediment concentration (SSC) in water bodies is essential for understanding the impacts of land use and land-cover management in a watershed. This study evaluated the potential of multispectral reflectance, obtained via a sensor mounted on a drone, to estimate SSC in a section of the Celeste River, a tributary of the Teles Pires River.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.3390/w18243154",
+    "title": "Assessing Watershed Decomposition for Dual-Drainage Modeling in Urban Catchments with Different Partition Boundaries and River Connectivity",
+    "authors": [
+     "Sang-Bo Sim",
+     "Hyung-Jun Kim"
+    ],
+    "journal": "Water",
+    "date": "2026-12-15",
+    "url": "https://doi.org/10.3390/w18243154",
+    "cc_by": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/ https://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "Partitioning an urban catchment can shorten coupled sewer–surface simulations but interrupt flow paths between districts. Whole-catchment simulations (Whole) were compared with merged independent districts (Parts) for a reference event and three synthetic storms in each of two Seoul catchments.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.3390/w18243155",
+    "title": "Sediment Microbial Reorganisation and Nitrification Potential in Free-Water-Surface Wetlands Receiving Carp Pond Water",
+    "authors": [
+     "Ivan Iliev",
+     "Angelina Ivanova",
+     "Velizar Gochev",
+     "Lena Ilieva",
+     "Yana Hristova",
+     "Miroslava Gocheva"
+    ],
+    "journal": "Water",
+    "date": "2026-12-15",
+    "url": "https://doi.org/10.3390/w18243155",
+    "cc_by": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/ https://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "Sediment microbial reorganisation in reflooded wetlands receiving aquaculture pond water is poorly documented. In this exploratory case study, we followed a carp polyculture pond and two parallel wetland cells in April, July and October 2025, combining 16S rRNA gene profiles with sediment chemistry, dehydrogenase activity, respiration and potential nitrification rate (PNR).",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.3390/w18243161",
+    "title": "Seasonal Groundwater–Surface Water Connectivity in a Monsoon-Dominated Mekong Sub-Basin, Northern Thailand: Isotope and Hydrochemical Evidence from 2019",
+    "authors": [
+     "Chirapa Tanya",
+     "Chotiwut Techakijvej",
+     "Somporn Chantara",
+     "Mao-Chang Liang",
+     "Kiattipong Kamdee",
+     "Patchareeya Chanruang"
+    ],
+    "journal": "Water",
+    "date": "2026-12-15",
+    "url": "https://doi.org/10.3390/w18243161",
+    "cc_by": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/ https://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "Seasonal groundwater–surface water (GW–SW) connectivity was investigated in the Wiang Pa Pao Basin (WPPB; 152 km2), a monsoon-dominated Mekong tributary basin in northern Thailand. Major ions and stable isotopes (δ18O, δD) were measured at 28 sites during three campaigns in 2019, the driest year of 1992–2024 at the nearest long-term rainfall stations, and interpreted with regional precipitation isotopes.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.1007/s11119-026-10489-5",
+    "title": "Ultrasonic assessment for non-invasive and rapid detection of water stress in avocado trees in semiarid regions",
+    "authors": [
+     "Lola Fariñas",
+     "E. Badal",
+     "M.A. Martínez-Gimeno",
+     "Luís Bonet",
+     "María Tasa",
+     "Tomás Enrique Gómez Álvarez-Arenas"
+    ],
+    "journal": "Precision Agriculture",
+    "date": "2026-12-15",
+    "url": "https://doi.org/10.1007/s11119-026-10489-5",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "Purpose Precise irrigation scheduling is critical for avocado (Persea americana) cultivation in semiarid regions to prevent yield losses from water stress. For precision agriculture, this requires non-invasive, real-time monitoring tools.",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.2166/hydro.2026.089",
+    "title": "Minimizing combined sewer overflows with online model-predictive reinforcement learning",
+    "authors": [
+     "Esther Hahyeon Kim",
+     "Mohsen Ghaffari",
+     "Martijn Angelo Goorden",
+     "Andreas Holck Høeg-Petersen",
+     "Kim Guldstrand Larsen",
+     "Thomas Dyhre Nielsen"
+    ],
+    "journal": "Journal of Hydroinformatics",
+    "date": "2026-12-14",
+    "url": "https://doi.org/10.2166/hydro.2026.089",
+    "cc_by": true,
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "Climate change is intensifying the frequency and magnitude of extreme rainfall, driving peak inflows that increasingly overwhelm the capacity of urban drainage systems and strain combined sewer networks, runoff storage facilities, and wastewater treatment plants.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.22059/ijhst.2025.393217.1060",
+    "title": "Optimizing Pomegranate Nutrient Uptake, Yield, and Fruit Quality using Growth Stimulants under Varying Irrigation Conditions",
+    "authors": [
+     "Abolfath Moradi",
+     "Majid Rajaie",
+     "Mohammad Reza Naeini"
+    ],
+    "journal": "International Journal of Horticultural Science and Technology",
+    "date": "2027-01-01",
+    "url": "https://doi.org/10.22059/ijhst.2025.393217.1060",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.1016/j.hydrch.2026.100071",
+    "title": "Evolution of urban water ecological footprints and water-saving requirements under hydrological risk constraints: A case study of Renhuai City, China",
+    "authors": [
+     "Ming Zhong",
+     "Zengchuan Dong",
+     "Jitao Zhang",
+     "Daoli Wang",
+     "Tianyan Zhang",
+     "Zhuozheng Li"
+    ],
+    "journal": "Hydrology Research",
+    "date": "2027-01",
+    "url": "https://doi.org/10.1016/j.hydrch.2026.100071",
+    "cc_by": true,
+    "license": "https://www.elsevier.com/tdm/userlicense/1.0/ https://www.elsevier.com/legal/tdmrep-license http://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.1016/j.hydrch.2026.100065",
+    "title": "Testing lake–aquifer connectivity in hyper-arid artificial wetlands: An anthropocene hydrogeological systems framework",
+    "authors": [
+     "Karla M. González-Valdez",
+     "B. Tawabini",
+     "I.S. Abu-Mahfouz"
+    ],
+    "journal": "Hydrology Research",
+    "date": "2027-01",
+    "url": "https://doi.org/10.1016/j.hydrch.2026.100065",
+    "cc_by": true,
+    "license": "https://www.elsevier.com/tdm/userlicense/1.0/ https://www.elsevier.com/legal/tdmrep-license http://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.1016/j.hydrch.2026.100069",
+    "title": "Thermal stratification and depth-dependent predictability of deep-water temperature in Miyun Reservoir, China",
+    "authors": [
+     "Daao Chen"
+    ],
+    "journal": "Hydrology Research",
+    "date": "2027-01",
+    "url": "https://doi.org/10.1016/j.hydrch.2026.100069",
+    "cc_by": true,
+    "license": "https://www.elsevier.com/tdm/userlicense/1.0/ https://www.elsevier.com/legal/tdmrep-license http://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "",
+    "source": "Crossref"
+   }
+  ]
+ },
+ {
   "date": "2026-12-14",
   "items": [
    {
