@@ -1,5 +1,214 @@
 [
  {
+  "date": "2026-12-17",
+  "items": [
+   {
+    "doi": "10.66348/abr.26.a76",
+    "title": "Influence of Climate-Resilient Crop Varieties on Smallholder Farmer Productivity",
+    "authors": [
+     "Abu Ahamed Sabbir"
+    ],
+    "journal": "Open-access journal",
+    "date": "2026-12-31",
+    "url": "https://doi.org/10.66348/abr.26.a76",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "Climate change poses significant challenges to smallholder agriculture in Bangladesh, where farmers are increasingly exposed to floods, droughts, salinity, and other environmental stresses. Climate-resilient crop varieties have been promoted as a key adaptation strategy to enhance productivity and reduce vulnerability; however, empirical evidence on their effectiveness remains limited and context-specific.",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.13005/msri/23020301",
+    "title": "Green and Rapid Approach for the Synthesis of ZnO Nanoparticles with Photocatalytic and Antibacterial Studies",
+    "authors": [
+     "Akanksha Tiwari",
+     "Neelam N",
+     "Devendra Kumar"
+    ],
+    "journal": "Material Science Research India",
+    "date": "2026-12-30",
+    "url": "https://doi.org/10.13005/msri/23020301",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "This research focuses on creating a more effective and dependable approach for generating zinc oxide nanoparticles from eco-friendly green tea (Camellia sinensis) leaf extract using a microwave synthesizer. Optical properties were studied using UV–Visible diffuse reflectance spectroscopy while HR-TEM indicates size reduction.",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.2166/wh.2026.305",
+    "title": "Molecular surveillance of intestinal protozoa in influent and effluent wastewater of four major hospitals in Iran",
+    "authors": [
+     "Hanieh Mohammad-Rahimi",
+     "Parsa Hajibeigi",
+     "Maryam Niyyati",
+     "Sara Nemati",
+     "Ehsan Javanmard",
+     "Hamed Mirjalali"
+    ],
+    "journal": "Journal of Water and Health",
+    "date": "2026-12-17",
+    "url": "https://doi.org/10.2166/wh.2026.305",
+    "cc_by": true,
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "Graphical abstract shows a summary of results. Hospital wastewater (HWW) is a complex and highly contaminated water containing pathogens, pharmaceuticals, and antimicrobial resistance (AMR) genes. The aim of this study was to evaluate the prevalence and the genetic distribution of enteric unicellular eukaryotic parasites (EUPEs) in four HWWs.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.3390/w18243173",
+    "title": "Floodplain Reconnection and Channel Pattern Restoration: Evidencing Morphological Response, Flow Inundation, and Physical Habitat Diversity",
+    "authors": [
+     "Neil Entwistle",
+     "George Heritage",
+     "David Milan"
+    ],
+    "journal": "Water",
+    "date": "2026-12-16",
+    "url": "https://doi.org/10.3390/w18243173",
+    "cc_by": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/ https://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "Post-project assessments of river restoration schemes are scarce and limit understanding of geomorphic and ecological response and recovery. We provide data on the immediate responses of a channel–floodplain reconnection project at Goldrill Beck, Cumbria, UK, highlighting geomorphic changes, new sedimentary habitats, flow inundation changes, and physical habitat improvements.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.3390/w18243171",
+    "title": "Pressure Fluctuations and Entropy Production in an Off-Design Francis Turbine",
+    "authors": [
+     "Zhi Zhang",
+     "Wanshuang Yi",
+     "Yang Liu",
+     "Shaojin Wei",
+     "Youping Li",
+     "Yuan Zheng"
+    ],
+    "journal": "Water",
+    "date": "2026-12-16",
+    "url": "https://doi.org/10.3390/w18243171",
+    "cc_by": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/ https://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "Part-load operation in a Francis turbine excites strong rotating pressure fluctuations in the draft tube, whereas small shifts near the high-efficiency point can alter hydraulic losses with little change in wall pressure.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.3390/w18243170",
+    "title": "From Thermal Processing to Balneological Application: Chemical Responses of Techirghiol Sapropelic Mud",
+    "authors": [
+     "Traian Virgiliu Surdu",
+     "Monica Surdu",
+     "Irina Franciuc",
+     "Elena Roxana Tucmeanu",
+     "Alin Iulian Tucmeanu",
+     "Lucian Șerbănescu"
+    ],
+    "journal": "Water",
+    "date": "2026-12-16",
+    "url": "https://doi.org/10.3390/w18243170",
+    "cc_by": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/ https://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "Background: Thermal conditioning is an essential step in preparing sapropelic mud for therapeutic applications, including mud baths and peloid packs. However, repeated heating may modify the chemical composition of the material before clinical use.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.3390/w18243165",
+    "title": "Characteristics of the Suspended Sediment–Salinity Relationship During Spring Tides in a Macrotidal Estuary: A Case Study of the Qiantang Estuary, China",
+    "authors": [
+     "Yuyu Ji",
+     "Jinhua Wen",
+     "Aiju You",
+     "Yingbiao Shi",
+     "Zhenhua Peng",
+     "Helong Wang"
+    ],
+    "journal": "Water",
+    "date": "2026-12-16",
+    "url": "https://doi.org/10.3390/w18243165",
+    "cc_by": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/ https://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "The coupling between suspended sediment concentration (SSC) and salinity controls estuarine material transport and saltwater intrusion, and underpins the indirect retrieval of salinity from SSC remote sensing.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.1080/23311932.2026.2775170",
+    "title": "Integrated Agri-IoT and computer vision framework for potato crop management and health assessment under drip irrigation: a two-year field evaluation",
+    "authors": [
+     "Alok Kumar Maurya",
+     "Ranjan Kumar",
+     "Amey Pathak"
+    ],
+    "journal": "Cogent Food & Agriculture",
+    "date": "2026-12-17",
+    "url": "https://doi.org/10.1080/23311932.2026.2775170",
+    "cc_by": false,
+    "license": "",
+    "excerpt": "",
+    "source": "DOAJ"
+   },
+   {
+    "doi": "10.52862/jqaas.2021.1.1.5",
+    "title": "EVALUATION OF MONSOON EFFECT ON GROUNDWATER QUALITY USING GIS MAPPING: A CASE STUDY OF BAHAWALNAGAR DISTRICT- PAKISTAN",
+    "authors": [
+     "Asif Ali",
+     "Muhammad Muaaz"
+    ],
+    "journal": "Journal of Quality Assurance in Agricultural Sciences",
+    "date": "2026-12-17",
+    "url": "https://doi.org/10.52862/jqaas.2021.1.1.5",
+    "cc_by": false,
+    "license": "",
+    "excerpt": "",
+    "source": "DOAJ"
+   },
+   {
+    "doi": "10.52862/jqaas.2021.1.1.3",
+    "title": "IRRIGATION WATER STATUS IN PAKISTAN, CHALLENGES AND MANAGEMENT STRATEGIES: A MINI REVIEW",
+    "authors": [
+     "Wajiha Anum",
+     "Liaquat Ali",
+     "Syed Ali Zulqadar"
+    ],
+    "journal": "Journal of Quality Assurance in Agricultural Sciences",
+    "date": "2026-12-17",
+    "url": "https://doi.org/10.52862/jqaas.2021.1.1.3",
+    "cc_by": false,
+    "license": "",
+    "excerpt": "",
+    "source": "DOAJ"
+   },
+   {
+    "doi": "10.1016/j.nxsust.2026.100636",
+    "title": "Hydrodynamic flood hazard mapping of extreme events in the North Western Himalayas",
+    "authors": [
+     "Mohmmad Idrees Attar",
+     "Junaid Nazir Khan",
+     "Yasir Altaf",
+     "Sameena Naseer",
+     "Shabir Ahmad Bangroo"
+    ],
+    "journal": "Next Sustainability",
+    "date": "2026-12-17",
+    "url": "https://doi.org/10.1016/j.nxsust.2026.100636",
+    "cc_by": false,
+    "license": "",
+    "excerpt": "",
+    "source": "DOAJ"
+   },
+   {
+    "doi": "10.1016/j.clwat.2026.100365",
+    "title": "Cr(VI) removal using magnetic coffee-husk biochar: Process optimization, adsorption modelling, regeneration and model transferability to tannery wastewater",
+    "authors": [
+     "Boaz Otieno Mboya",
+     "Bernard Ouma Alunda",
+     "Geoffrey Otieno",
+     "Dan Tigalana"
+    ],
+    "journal": "Cleaner Water",
+    "date": "2026-12-17",
+    "url": "https://doi.org/10.1016/j.clwat.2026.100365",
+    "cc_by": false,
+    "license": "",
+    "excerpt": "",
+    "source": "DOAJ"
+   }
+  ]
+ },
+ {
   "date": "2026-12-16",
   "items": [
    {
