@@ -1,5 +1,218 @@
 [
  {
+  "date": "2026-12-18",
+  "items": [
+   {
+    "doi": "10.5281/zenodo.25317719",
+    "title": "AI in Agriculture: Advantages, Difficulties, and Developments",
+    "authors": [
+     "Vinod Madhao Barde"
+    ],
+    "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+    "date": "2026-12-31",
+    "url": "https://doi.org/10.5281/zenodo.25317719",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "AI is changing farming by making it possible to do precision farming, which increases productivity and promotes sustainability. The use of AI technologies like machine learning, computer vision, robots, and predictive analytics has changed the way farmers do things.",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.3390/w18243183",
+    "title": "Seasonal Occurrence and Organ-Specific Burdens of Microplastics in Integrated Rice–Shrimp and Rice–Crayfish Rotation Systems",
+    "authors": [
+     "Jinwei Lv",
+     "Yinchuan Li",
+     "Jun Chen",
+     "Junhao Ke",
+     "Binsong Jin",
+     "Yingying Wang"
+    ],
+    "journal": "Water",
+    "date": "2026-12-17",
+    "url": "https://doi.org/10.3390/w18243183",
+    "cc_by": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/ https://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "Seasonal microplastic occurrence and organ-specific burdens remain poorly resolved in integrated rice–aquaculture systems. We surveyed soil and surface water across four seasons, plus paired gastrointestinal tracts (GIT) and gills of Macrobrachium nipponense and Procambarus clarkii, in replicated rice–M.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.3390/w18243186",
+    "title": "Hydrogeochemical Evolution and Groundwater Quality of the Alta Babícora Aquifer, Chihuahua, Mexico",
+    "authors": [
+     "Alejandro Villalobos-Aragón",
+     "Sarai Castillo-García",
+     "Vanessa Espejel-García",
+     "Daphne Espejel-García"
+    ],
+    "journal": "Water",
+    "date": "2026-12-17",
+    "url": "https://doi.org/10.3390/w18243186",
+    "cc_by": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/ https://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "The Alta Babícora aquifer in northwestern Chihuahua, Mexico, supports domestic, agricultural, and livestock activities and encompasses Babícora Lake. This study assessed groundwater quality and hydrogeochemical characteristics using 44 samples collected from wells and waterholes during summer 2021 and early winter 2022.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.3390/w18243182",
+    "title": "Biodiversity of Freshwater Ecosystems: Monitoring and Conservation, 2nd Edition",
+    "authors": [
+     "Igor Zelnik",
+     "Mateja Germ"
+    ],
+    "journal": "Water",
+    "date": "2026-12-17",
+    "url": "https://doi.org/10.3390/w18243182",
+    "cc_by": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/ https://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "Although we are aware of the biodiversity decline in freshwater ecosystems, there is further deterioration of these valuable ecosystems and the biodiversity within them [...]",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.3390/w18243181",
+    "title": "Remote Sensing and GIS for Water–Nitrogen Management in Irrigated Agriculture: Monitoring Nitrogen Losses, Guiding Management Interventions, and Verifying Environmental Outcomes",
+    "authors": [
+     "Ning Liu",
+     "Bin Xu",
+     "Leilei Ji",
+     "Xi Shen",
+     "Jia Chen",
+     "Ling Zhou"
+    ],
+    "journal": "Water",
+    "date": "2026-12-17",
+    "url": "https://doi.org/10.3390/w18243181",
+    "cc_by": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/ https://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "Irrigation and rainfall drive nitrate leaching and nitrogen (N) export via runoff and drainage, while irrigation scheduling and fertigation regulate the soil moisture and surface conditions that control ammonia (NH3) volatilization and nitrous oxide (N2O) emissions.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.1016/j.hydrch.2026.100073",
+    "title": "Three decades of trends in dissolved organic matter and nutrient export across Estonian river catchments",
+    "authors": [
+     "Oliver Koit",
+     "Chu Nguyen Hoang Anh",
+     "Jaanus Terasmaa"
+    ],
+    "journal": "Hydrology Research",
+    "date": "2027-01",
+    "url": "https://doi.org/10.1016/j.hydrch.2026.100073",
+    "cc_by": true,
+    "license": "https://www.elsevier.com/tdm/userlicense/1.0/ https://www.elsevier.com/legal/tdmrep-license http://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.3389/frfst.2026.2008618",
+    "title": "The trade-off between food safety and sustainability in the utilization of agroindustrial waste and wastewater within a circular economy framework",
+    "authors": [
+     "Lucía Brelis",
+     "Lucía Brelis",
+     "Rocío Corfield",
+     "Rocío Corfield",
+     "Verónica Busch",
+     "Verónica Busch"
+    ],
+    "journal": "Frontiers in Food Science and Technology",
+    "date": "2026-12-18",
+    "url": "https://doi.org/10.3389/frfst.2026.2008618",
+    "cc_by": false,
+    "license": "",
+    "excerpt": "",
+    "source": "DOAJ"
+   },
+   {
+    "doi": "10.3389/fclim.2026.2009384",
+    "title": "Examining the geographic overlap of health burden, flood risk, and tree canopy: implications for climate adaptation planning in a coastal city",
+    "authors": [
+     "Meredith Hovis",
+     "Joanne Halls",
+     "Huili Hao",
+     "Monica Rother",
+     "Morgan Kondratick",
+     "Morgan Kondratick"
+    ],
+    "journal": "Frontiers in Climate",
+    "date": "2026-12-18",
+    "url": "https://doi.org/10.3389/fclim.2026.2009384",
+    "cc_by": false,
+    "license": "",
+    "excerpt": "",
+    "source": "DOAJ"
+   },
+   {
+    "doi": "10.3389/frwa.2026.2054282",
+    "title": "How Peru’s Basin Water Resources Councils assess participation and water conflict in mining regions",
+    "authors": [
+     "Veronica Palao-Cano",
+     "Jorge Luis Cáceres-Arce",
+     "Juan Carlos Alcazar-Gonzales",
+     "José Suarez-Zanabria",
+     "María Laura Benavides-Catacora",
+     "James Carlos Fernández-Salguero"
+    ],
+    "journal": "Frontiers in Water",
+    "date": "2026-12-18",
+    "url": "https://doi.org/10.3389/frwa.2026.2054282",
+    "cc_by": false,
+    "license": "",
+    "excerpt": "",
+    "source": "DOAJ"
+   },
+   {
+    "doi": "10.3389/fenvs.2026.1867431",
+    "title": "Comparative analysis between mineral and municipal wastewater digestate-derived recycled fertilizers: impact on Lactuca sativa growth and pollutant leaching",
+    "authors": [
+     "Annaliza Cainglet",
+     "Juho Uzkurt Kaljunen",
+     "Anna Mikola",
+     "Elisangela Heidescheidt"
+    ],
+    "journal": "Frontiers in Environmental Science",
+    "date": "2026-12-18",
+    "url": "https://doi.org/10.3389/fenvs.2026.1867431",
+    "cc_by": false,
+    "license": "",
+    "excerpt": "",
+    "source": "DOAJ"
+   },
+   {
+    "doi": "10.3389/fenvs.2026.2014903",
+    "title": "Development of phyto-assisted silver-mesoporous silica composites for the remediation of antibiotic-resistant bacteria from treated wastewater",
+    "authors": [
+     "E. Babu Vamsi",
+     "C. P. Devatha"
+    ],
+    "journal": "Frontiers in Environmental Science",
+    "date": "2026-12-18",
+    "url": "https://doi.org/10.3389/fenvs.2026.2014903",
+    "cc_by": false,
+    "license": "",
+    "excerpt": "",
+    "source": "DOAJ"
+   },
+   {
+    "doi": "10.3389/frwa.2026.2046880",
+    "title": "Retrospective analysis of wastewater compliance records from industrial and institutional facilities",
+    "authors": [
+     "Svetlana Ilić",
+     "Srđan Šabić",
+     "Predrag Ilić",
+     "Predrag Ilić",
+     "Novo Pržulj",
+     "Ljiljana Stojanović Bjelić"
+    ],
+    "journal": "Frontiers in Water",
+    "date": "2026-12-18",
+    "url": "https://doi.org/10.3389/frwa.2026.2046880",
+    "cc_by": false,
+    "license": "",
+    "excerpt": "",
+    "source": "DOAJ"
+   }
+  ]
+ },
+ {
   "date": "2026-12-17",
   "items": [
    {
