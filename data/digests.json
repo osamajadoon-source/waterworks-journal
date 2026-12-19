@@ -1,5 +1,221 @@
 [
  {
+  "date": "2026-12-19",
+  "items": [
+   {
+    "doi": "10.22194/jgias/26.2380",
+    "title": "Thermal Conversion of Wastewater Sludge into Safe Mineral Resources: A Sustainable Approach to Environmental Risk Reduction",
+    "authors": [
+     "Vasily Semenov",
+     "Marina Vladimirovna Grafkina"
+    ],
+    "journal": "Journal of Global Innovations in Agricultural Sciences",
+    "date": "2027-01-18",
+    "url": "https://doi.org/10.22194/jgias/26.2380",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "The buildup of wastewater sludge may cause seepage into the soil, contamination of water, and distribution of pathogenic microorganism’s pollution.",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.1039/d6ra09493g",
+    "title": "UV-vis responsive photocatalytic ceramic membranes based on TiO 2 /rGO/PANI: simultaneous separation and photodegradation of amoxicillin with statistical optimization",
+    "authors": [
+     "Mahmoud Moharrami",
+     "Mohammadreza Omidkhah"
+    ],
+    "journal": "RSC Advances",
+    "date": "2027-01-01",
+    "url": "https://doi.org/10.1039/d6ra09493g",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "The escalating presence of pharmaceutical contaminants in water resources, particularly antibiotics such as amoxicillin, poses significant environmental and health risks that conventional treatment methods fail to address effectively. The development of cost-effective, energy-efficient, and reusable treatment technologies is essential for sustainable wastewater management.",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.1039/d6ra11749j",
+    "title": "Chitin and electrospun PVP membranes incorporating biosynthesized silver nanoparticles for heavy metal remediation",
+    "authors": [
+     "Samia Siddiqui",
+     "Afsheen Aman",
+     "Arsalan Ahmed",
+     "Tahira Mohsin Ali",
+     "Tooba Naveed",
+     "Asma Ansari"
+    ],
+    "journal": "RSC Advances",
+    "date": "2027-01-01",
+    "url": "https://doi.org/10.1039/d6ra11749j",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "Heavy metal contamination in water bodies poses severe ecological and public health risks, driving the need for sustainable, low-cost remediation technologies capable of removing toxic ions at trace concentrations.",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.1039/d6ra09571b",
+    "title": "Spin-coated rGO-PAM/PES membranes with tunable salt diffusion under a concentration gradient",
+    "authors": [
+     "Omer Osman",
+     "Feras M. Kafiah",
+     "Ahmed Ibrahim",
+     "Omar K. Omar",
+     "H. Alkhatib",
+     "Tahar Laoui"
+    ],
+    "journal": "RSC Advances",
+    "date": "2027-01-01",
+    "url": "https://doi.org/10.1039/d6ra09571b",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "Commercial polyethersulfone (PES) ultrafiltration supports were modified by sequential spin coating of polyacrylamide (PAM) and graphene oxide (GO), followed by hydroiodic acid (HI) vapor treatment. Two GO deposition concentrations and two HI solution temperatures (25 and 80 °C) were compared using static, concentration-gradient-driven KCl and MgSO4 diffusion measurements in a side-by-side cell, without applied hydraulic pressure.",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.1039/d6ra08468k",
+    "title": "Co-carbonization of a polyethylene terephthalate-derived metal–organic framework with polyethylene terephthalate for peroxymonosulfate activation and metronidazole degradation",
+    "authors": [
+     "Zhikun Chen",
+     "Meng Li",
+     "Patryk Oleszczuk",
+     "Sören Thiele‐Bruhn",
+     "Eakalak Khan",
+     "Chongqing Wang"
+    ],
+    "journal": "RSC Advances",
+    "date": "2027-01-01",
+    "url": "https://doi.org/10.1039/d6ra08468k",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "Persulfate-based advanced oxidation processes (PS-AOPs) are highly effective for eliminating emerging pollutants; however, the availability of efficient catalysts remains a major limitation. This study hypothesizes that the co-carbonization of metal-organic frameworks (MOFs) and plastics can improve catalytic performance.",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.3390/w18243199",
+    "title": "Start-Up and Nitrogen Removal in a Continuous-Flow Anoxic/Oxic/Anoxic System with Local Sludge Return",
+    "authors": [
+     "Huirong Wang",
+     "Shuai Liu",
+     "Yingyu Tan",
+     "Huimin Ding",
+     "Can Qian",
+     "Jianchuan Pei"
+    ],
+    "journal": "Water",
+    "date": "2026-12-18",
+    "url": "https://doi.org/10.3390/w18243199",
+    "cc_by": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/ https://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "A 45-day laboratory-scale experiment evaluated the start-up of a continuous-flow anoxic/oxic/anoxic (A/O/A) system using synthetic mineral wastewater. The system comprised a nitrite-fed upstream anoxic reactor (A1), an aerobic reactor (O) with 50% local sludge return, and an acetate-fed downstream anoxic reactor (A2), without interstage liquid recycle to A1.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.3390/w18243198",
+    "title": "Interpretable Hybrid Modelling of Piezometric Head in Earth-Rock Dams Using Segmented HRT Regression and Neural Residual Compensation",
+    "authors": [
+     "Ren-Kai Chang",
+     "Yin Cheng",
+     "Zhen-Hua Zhang",
+     "Ming-Liang Chen",
+     "Da-Hai Chang"
+    ],
+    "journal": "Water",
+    "date": "2026-12-18",
+    "url": "https://doi.org/10.3390/w18243198",
+    "cc_by": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/ https://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "Reliable seepage monitoring is critical for dam safety, yet conventional hydrostatic–rainfall–time (HRT) statistical models often generalize poorly outside the calibration period despite good calibration fitting.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.3390/w18243197",
+    "title": "Occurrence of PFAS, Pesticides and Heavy Metals in Recycled Water Linked to Agricultural Reuse in Bengaluru, India",
+    "authors": [
+     "Devishetty Jayadevappa Kotresh",
+     "Hadiveppa Marulappa Jayadeva",
+     "Dharmappa Hagare",
+     "Prashant Srivastava",
+     "Gundappa Guruputrappa Kadalli",
+     "Byrappa Shahathure Lalitha"
+    ],
+    "journal": "Water",
+    "date": "2026-12-18",
+    "url": "https://doi.org/10.3390/w18243197",
+    "cc_by": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/ https://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "Per- and polyfluoroalkyl substances (PFASs), pesticides and heavy metals have gained significant attention due to their potential risks to environmental and human health. The occurrence and distribution of these contaminants in recycled water (RW) are of increasing concern, particularly with respect to its reuse for agricultural purposes.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.3390/w18243192",
+    "title": "MicroNIR Spectroscopy as a Rapid Screening Technique for Bacterial Discrimination in Aqueous Suspensions: A Proof-of-Concept Study",
+    "authors": [
+     "Agnese Bruno",
+     "Elena Papa",
+     "Tatsiana Pobat",
+     "Gaia Rizzo",
+     "Gianluca Gianfranceschi",
+     "Giordano Putzolu"
+    ],
+    "journal": "Water",
+    "date": "2026-12-18",
+    "url": "https://doi.org/10.3390/w18243192",
+    "cc_by": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/ https://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "Pseudomonas aeruginosa is an opportunistic waterborne pathogen whose surveillance relies on time-consuming culture-based methods that cannot detect viable but non-culturable (VBNC) cells. This proof-of-concept study investigated handheld MicroNIR spectroscopy (908–1676 nm) for discriminating bacterial suspensions from saline blanks and characterizing spectral changes after inactivation.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.2166/wcc.2026.551",
+    "title": "Climate change impact assessment on water cycle and hydroclimatic extremes in the Kokcha Basin, Afghanistan",
+    "authors": [
+     "Najeebullah Jamal",
+     "Keisuke Sato"
+    ],
+    "journal": "Journal of Water and Climate Change",
+    "date": "2026-12-18",
+    "url": "https://doi.org/10.2166/wcc.2026.551",
+    "cc_by": true,
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "Conceptual illustration showing how climate change (changes in precipitation and temperature) alters water cycle components and river flow extremes. Climate change is projected to change water cycle components and intensify hydroclimatic extreme events.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.2166/hydro.2026.253",
+    "title": "Explainable productive-well favorability mapping and resampling stability in Wonju, South Korea",
+    "authors": [
+     "Sooyeon Han",
+     "Saro Lee"
+    ],
+    "journal": "Journal of Hydroinformatics",
+    "date": "2026-12-18",
+    "url": "https://doi.org/10.2166/hydro.2026.253",
+    "cc_by": true,
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "Groundwater favorability maps can be sensitive to the spatial distribution of training observations and the choice of background locations. This study developed an explainable hydroinformatics workflow for relative productive-well favorability in Wonju, South Korea.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.2166/hydro.2026.196",
+    "title": "A GAN-PINN integrated framework for water level data augmentation in data-sparse mountainous regions",
+    "authors": [
+     "Li Dengsong",
+     "Mou Guming",
+     "Wang Jiling",
+     "Yang Qing",
+     "Zhang Yan",
+     "Ren Lv"
+    ],
+    "journal": "Journal of Hydroinformatics",
+    "date": "2026-12-17",
+    "url": "https://doi.org/10.2166/hydro.2026.196",
+    "cc_by": true,
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "Graph showing the water-level prediction framework integrating GAN-PINN with Bi-LSTM, validated by time-series plots from three hydrological stations. The incompleteness of water level data in mountainous river areas restricts the accuracy of water level prediction based on artificial intelligence.",
+    "source": "Crossref"
+   }
+  ]
+ },
+ {
   "date": "2026-12-18",
   "items": [
    {
