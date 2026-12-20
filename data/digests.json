@@ -1,5 +1,218 @@
 [
  {
+  "date": "2026-12-20",
+  "items": [
+   {
+    "doi": "10.22194/jgias/26.2205",
+    "title": "Pig Manure Increases the Yield of Cowpeas and Green Grams under Moisture Stress Conditions",
+    "authors": [
+     "Anisia W. Njiru",
+     "Justine Muhoro Nyaga"
+    ],
+    "journal": "Journal of Global Innovations in Agricultural Sciences",
+    "date": "2027-01-18",
+    "url": "https://doi.org/10.22194/jgias/26.2205",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "Green grams (Vigna radiata) and cowpeas (Vigna unguiculata) are essential crops grown in many households in Sub-Saharan Africa for food, cash, and animal feeds. They are rich in dietary proteins and are consumed as vegetables or as dry grains.",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.1039/d6ra10031g",
+    "title": "Evaluating hydrothermal, microwave-assisted, and solvothermal Al-MOF synthesis methods for enhanced oil recovery through wettability alteration and interfacial tension reduction",
+    "authors": [
+     "Fatemeh Abdavi",
+     "Mahsa Baghban Salehi",
+     "Farzin Saghandali",
+     "Salman Taheri"
+    ],
+    "journal": "RSC Advances",
+    "date": "2027-01-01",
+    "url": "https://doi.org/10.1039/d6ra10031g",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "Metal-organic frameworks (MOFs) have recently emerged as promising nanostructured materials for enhanced oil recovery due to their tunable structure and interfacial activity. This study investigates the effect of different MOF synthesis methods on the physicochemical properties of aluminum-based metal-organic frameworks (Al-MOFs) and their performance in EOR applications.",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.1039/d6ra10934a",
+    "title": "Salvia spinosa –poly(acrylic acid) composite hydrogels as bifunctional platforms: fixed-bed Cd(ii) adsorption kinetics and antifouling mixed-matrix membrane filtration",
+    "authors": [
+     "Muhammad Saad Riaz",
+     "Anisa Arif",
+     "Tauqeer Ahmad",
+     "Azhar Abbas",
+     "Saima Ashraf",
+     "Abeer M. Beagan"
+    ],
+    "journal": "RSC Advances",
+    "date": "2027-01-01",
+    "url": "https://doi.org/10.1039/d6ra10934a",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "Cadmium (Cd2+) contamination poses a significant environmental challenge, requiring effective, scalable removal technologies because of its high toxicity and mobility. This research assessed this biomaterial's potential as an adsorbent for removing cadmium ions (Cd2+) and as a functional filler in a mixed matrix membrane (MMM) containing polyethersulfone (PES).",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.1039/d6ra10076g",
+    "title": "Hybrid photocatalytic mixed-matrix woven forward osmosis PES membranes: integration of TiO 2 and GO for water reuse and recovery",
+    "authors": [
+     "Mervat Nasr",
+     "Sahar Saad Ali",
+     "Hanafy M. Abd El-Salam",
+     "Hany Hamdy",
+     "Mohamed Zayed",
+     "Mohamed Shaban"
+    ],
+    "journal": "RSC Advances",
+    "date": "2027-01-01",
+    "url": "https://doi.org/10.1039/d6ra10076g",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "Development of forward osmosis (FO) membranes that simultaneously exhibit high water permeability, low reverse solute flux and long-term fouling resistance is a major challenge for sustainable water reuse.",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.2166/hydro.2026.103",
+    "title": "The effects of sample type, chemical analyte, and calibration algorithm on ultraviolet-visible spectral water quality analysis",
+    "authors": [
+     "Joe Barrett Carter",
+     "Eban Bean",
+     "Aditya Singh",
+     "Alexander Reisinger"
+    ],
+    "journal": "Journal of Hydroinformatics",
+    "date": "2026-12-19",
+    "url": "https://doi.org/10.2166/hydro.2026.103",
+    "cc_by": true,
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "Conceptual diagram summarizing a study that integrates hydrochemical analysis, UV-visible absorption spectroscopy, and machine learning (ML) to evaluate prediction performance for water quality constituents. The figure is divided into three sections: Topic, Methods, and Results.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.3390/w18243193",
+    "title": "Stormwater Runoff in the Historic Urban Fabric: A Case Study of the Rynek Dębnicki Area in Kraków",
+    "authors": [
+     "Matylda Wdowiarz-Bilska",
+     "Marta Łapuszek",
+     "Jakub Błachut",
+     "Janusz Filipczyk",
+     "Katarzyna Zawada-Pęgiel"
+    ],
+    "journal": "Water",
+    "date": "2026-12-18",
+    "url": "https://doi.org/10.3390/w18243193",
+    "cc_by": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/ https://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "Heavy rainfall poses a challenge for stormwater management, especially in urban areas with a high proportion of impervious surfaces. The aim of the study was to assess how existing land-development patterns and the share of biologically active areas affect calculated surface runoff in compact historic urban fabric, using the Rynek Dębnicki area in Kraków as a case study.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.3390/w18243203",
+    "title": "Urban-Scale Flood Modelling for the Built Environment: Approaches, Coupling Strategies, Boundary Conditions, and Emerging Digital Workflows",
+    "authors": [
+     "Artemis Georgiou",
+     "Anastasios Petrou",
+     "Paris A. Fokaides"
+    ],
+    "journal": "Water",
+    "date": "2026-12-18",
+    "url": "https://doi.org/10.3390/w18243203",
+    "cc_by": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/ https://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "Urban flooding presents a major challenge for the built environment, particularly in dense urban areas characterised by extensive impervious surfaces, complex drainage networks, ageing infrastructure, and increasing use of underground spaces.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.3390/w18243194",
+    "title": "Hydrochemical, Stable-Isotope, and Radiological Assessment of Water Quality in the Shatt Al-Shamiya River and Adjacent Shallow Groundwater, Central Iraq",
+    "authors": [
+     "Amer A. Mohammed",
+     "Zainab Salah Abd Alameer",
+     "Ali A. Al Maliki",
+     "Tofeeq Ahmad",
+     "Ahmed Gad",
+     "Alaa Ahmed"
+    ],
+    "journal": "Water",
+    "date": "2026-12-18",
+    "url": "https://doi.org/10.3390/w18243194",
+    "cc_by": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/ https://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "Water quality in regulated river systems and adjacent irrigated alluvial areas is important for drinking-water supply and agricultural use. This study presents a cross-sectional assessment of Shatt al-Shamiya River water and nearby shallow groundwater based on 12 river-water samples and four groundwater samples collected during a single campaign in April 2025.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.3390/w18243195",
+    "title": "Unlocking Biogas Potential: Evaluating Paper Sludge Inhibition in Anaerobic Co-Digestion",
+    "authors": [
+     "Dagmar Samešová",
+     "Adam Pochyba",
+     "Marián Schwarz",
+     "Jarmila Schmidtová",
+     "Juraj Poništ",
+     "Michal Sečkár"
+    ],
+    "journal": "Water",
+    "date": "2026-12-18",
+    "url": "https://doi.org/10.3390/w18243195",
+    "cc_by": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/ https://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "Paper mill sludge (PMS), generated during industrial wastewater treatment, represents a challenging residual material because of its variable composition and high content of fibrous and inorganic matter. This study investigated the influence of the proportion of PMS on anaerobic treatment performance, with a particular emphasis on soluble chemical oxygen demand (SCOD) removal, pH evolution, and biogas production.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.2166/hydro.2026.129",
+    "title": "Adaptive gate-operation scheduling for reservoir safety and aquaculture salinity management in a tide-dominated estuary: a case study of Kangryong Lake, DPRK",
+    "authors": [
+     "Hong Yon Ri",
+     "Ju Song Kim",
+     "Kum-Ryong Jo",
+     "Myong-Bong Jo"
+    ],
+    "journal": "Journal of Hydroinformatics",
+    "date": "2026-12-17",
+    "url": "https://doi.org/10.2166/hydro.2026.129",
+    "cc_by": true,
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "Graphical abstract summarising a study of adaptive gate-operation scheduling for reservoir safety and aquaculture salinity management at Kangryong Lake, a tide-dominated estuary reservoir in the DPRK.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.1016/j.jag.2026.105727",
+    "title": "Multimodal information fusion for flood disaster monitoring using Bayesian occupancy grids and Kalman filtering",
+    "authors": [
+     "Abdalraheem Ijjeh",
+     "José Ramiro Martínez-de Dios",
+     "Anibal Ollero"
+    ],
+    "journal": "International Journal of Applied Earth Observations and Geoinformation",
+    "date": "2026-12-20",
+    "url": "https://doi.org/10.1016/j.jag.2026.105727",
+    "cc_by": false,
+    "license": "",
+    "excerpt": "",
+    "source": "DOAJ"
+   },
+   {
+    "doi": "10.1016/j.ceja.2026.101637",
+    "title": "Hydrothermal fabrication of mesoporous hydroxysodalite from natural zeolite for Cr(III) removal from tannery wastewater",
+    "authors": [
+     "Saba Parviznia",
+     "Amin Salem",
+     "Shiva Salem"
+    ],
+    "journal": "Chemical Engineering Journal Advances",
+    "date": "2026-12-20",
+    "url": "https://doi.org/10.1016/j.ceja.2026.101637",
+    "cc_by": false,
+    "license": "",
+    "excerpt": "",
+    "source": "DOAJ"
+   }
+  ]
+ },
+ {
   "date": "2026-12-19",
   "items": [
    {
