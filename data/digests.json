@@ -1,5 +1,223 @@
 [
  {
+  "date": "2026-12-21",
+  "items": [
+   {
+    "doi": "10.3390/w18243216",
+    "title": "Understanding Fresh Groundwater-Saltwater Interactions: An Integrated Review of Investigation Techniques Across Coastal and Terrestrial Settings",
+    "authors": [
+     "Tanushree Gupta",
+     "Brijesh Kumar Yadav",
+     "Maurizio Polemio"
+    ],
+    "journal": "Water",
+    "date": "2026-12-21",
+    "url": "https://doi.org/10.3390/w18243216",
+    "cc_by": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/ https://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "Groundwater salinization in terrestrial and coastal aquifers is a complex process governed by anthropogenic activities, marine influences, and natural hydrogeochemical processes. Previous studies indicate that freshwater–saltwater interaction (FSI) largely determines the long-term fate of freshwater aquifers.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.3390/w18243215",
+    "title": "Correction: Tien Bui et al. A Hybrid Computational Intelligence Approach to Groundwater Spring Potential Mapping. Water 2019, 11, 2013",
+    "authors": [
+     "Dieu Tien Bui",
+     "Ataollah Shirzadi",
+     "Kamran Chapi",
+     "Himan Shahabi",
+     "Biswajeet Pradhan",
+     "Binh Thai Pham"
+    ],
+    "journal": "Water",
+    "date": "2026-12-21",
+    "url": "https://doi.org/10.3390/w18243215",
+    "cc_by": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/ https://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "In the original publication [...]",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.3390/w18243211",
+    "title": "Artificial Intelligence-Driven Water Demand Forecasting and Water-Scarcity-Aware Decision Support in Textile Dyeing Facilities",
+    "authors": [
+     "Serkan Kartal",
+     "Mustafa Yılmaz",
+     "Kübra Yılmaz",
+     "Tuğçe Demirdelen"
+    ],
+    "journal": "Water",
+    "date": "2026-12-20",
+    "url": "https://doi.org/10.3390/w18243211",
+    "cc_by": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/ https://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "Textile dyeing is among the most water-intensive manufacturing processes, making reliable water-demand forecasting essential for production planning and water-efficiency management. This facility-level case study develops an artificial intelligence-driven decision-support framework for one-step-ahead monthly water consumption forecasting using 144 months of multivariate operational data collected from a textile yarn-dyeing facility between 2011 and 2022.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.3390/w18243213",
+    "title": "Long-Term Evolution and Spatial Stability of Mid-Channel Bars Downstream of the Three Gorges Dam",
+    "authors": [
+     "Fujian Li",
+     "Qiang Wang",
+     "Ting Wang",
+     "Zhihui Ren",
+     "Huaibao Ma",
+     "Xiuji Guo"
+    ],
+    "journal": "Water",
+    "date": "2026-12-20",
+    "url": "https://doi.org/10.3390/w18243213",
+    "cc_by": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/ https://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "Reservoir operation alters downstream flow and sediment regimes, thereby affecting the evolution and stability of downstream mid-channel bars. This study proposed a method for identifying the spatial states of mid-channel bars by integrating bar occurrence frequency and net spatial transition.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.3389/fmicb.2026.1961801",
+    "title": "Groundwater environmental microbiome response to biostimulation and bioaugmentation as remedies for chlorinated solvent contamination",
+    "authors": [
+     "Rebecca Reiss",
+     "Peter Guerra",
+     "Oleg Makhnin",
+     "Arun K. Wahi"
+    ],
+    "journal": "Frontiers in Microbiology",
+    "date": "2026-12-21",
+    "url": "https://doi.org/10.3389/fmicb.2026.1961801",
+    "cc_by": false,
+    "license": "",
+    "excerpt": "",
+    "source": "DOAJ"
+   },
+   {
+    "doi": "10.36721/pjps/2026.40.17609.1",
+    "title": "Biomedical evaluation of endodontic irrigation strategies for controlling apical debris extrusion: An in-vitro study",
+    "authors": [
+     "Elifnur Atabay",
+     "Turgut Yagmur Yalcin",
+     "Kadir Erden",
+     "Selcuk Gokyay",
+     "Yusuf Burak Batur",
+     "Muzaffer Emir Dincol"
+    ],
+    "journal": "Pakistan Journal of Pharmaceutical Sciences",
+    "date": "2026-12-21",
+    "url": "https://doi.org/10.36721/pjps/2026.40.17609.1",
+    "cc_by": false,
+    "license": "",
+    "excerpt": "",
+    "source": "DOAJ"
+   },
+   {
+    "doi": "10.22207/jpam.20.4.68",
+    "title": "Decolorization of Reactive Dyes from Textile Wastewater by an Environmentally Adapted Salmonella sp.",
+    "authors": [
+     "Md. Rashadul Islam",
+     "Md. Ashik Imran",
+     "Pushpita Sarker",
+     "H.M. Syeed Uddin",
+     "Touhida Ishma",
+     "Mohammad Abdullah-Al-Shoeb"
+    ],
+    "journal": "Journal of Pure and Applied Microbiology",
+    "date": "2026-12-21",
+    "url": "https://doi.org/10.22207/jpam.20.4.68",
+    "cc_by": false,
+    "license": "",
+    "excerpt": "",
+    "source": "DOAJ"
+   },
+   {
+    "doi": "10.22059/jlib.2025.391697.1774",
+    "title": "Integrating Knowledge Management and Machine Learning for Water Treatment Optimization: A Case Study at Koot Amir Water Treatment Plant",
+    "authors": [
+     "Hadi Alhaei",
+     "Mansoor Koohi Rostami",
+     "Seyed Mohammad Ashrafi"
+    ],
+    "journal": "تحقیقات کتابداری و اطلاع‌رسانی دانشگاهی",
+    "date": "2026-12-21",
+    "url": "https://doi.org/10.22059/jlib.2025.391697.1774",
+    "cc_by": false,
+    "license": "",
+    "excerpt": "",
+    "source": "DOAJ"
+   },
+   {
+    "doi": "10.20078/j.eep.20251115",
+    "title": "Advances in the Application of Gel-Based Sustained-Release Materials for In Situ Groundwater Remediation",
+    "authors": [
+     "Jiahao Zhang",
+     "Ao Wang",
+     "Shuangjie Xiao",
+     "Haoxuan Zhang",
+     "Haoran Dong"
+    ],
+    "journal": "能源环境保护",
+    "date": "2026-12-21",
+    "url": "https://doi.org/10.20078/j.eep.20251115",
+    "cc_by": false,
+    "license": "",
+    "excerpt": "",
+    "source": "DOAJ"
+   },
+   {
+    "doi": "10.20078/j.eep.20261103",
+    "title": "Research Progress on Treatment Technologies and Resource Recovery of Gas-Field Wastewater",
+    "authors": [
+     "Jianli Li",
+     "Chao Zhou",
+     "Tao Wang",
+     "Rui Cui",
+     "Peilin Shen",
+     "Jiawei Zhu"
+    ],
+    "journal": "能源环境保护",
+    "date": "2026-12-21",
+    "url": "https://doi.org/10.20078/j.eep.20261103",
+    "cc_by": false,
+    "license": "",
+    "excerpt": "",
+    "source": "DOAJ"
+   },
+   {
+    "doi": "10.3389/frai.2026.1964418",
+    "title": "CausalTCN-India: a variational mode decomposition and cross-attention temporal convolutional network for multi-horizon groundwater level forecasting across heterogeneous Indian urban aquifers",
+    "authors": [
+     "Mohammed Faizan N",
+     "Sujatha V"
+    ],
+    "journal": "Frontiers in Artificial Intelligence",
+    "date": "2026-12-21",
+    "url": "https://doi.org/10.3389/frai.2026.1964418",
+    "cc_by": false,
+    "license": "",
+    "excerpt": "",
+    "source": "DOAJ"
+   },
+   {
+    "doi": "10.3389/frwa.2026.1939228",
+    "title": "The pre-scaling filter in socio-hydrology systems: evidence from smallholder landscapes in Malawi",
+    "authors": [
+     "Tinashe Lindel Dirwai",
+     "Tinashe Lindel Dirwai",
+     "Thato Mabele",
+     "Barbara van Koppen",
+     "Mirriam Makungwe",
+     "Nkateko Langa"
+    ],
+    "journal": "Frontiers in Water",
+    "date": "2026-12-21",
+    "url": "https://doi.org/10.3389/frwa.2026.1939228",
+    "cc_by": false,
+    "license": "",
+    "excerpt": "",
+    "source": "DOAJ"
+   }
+  ]
+ },
+ {
   "date": "2026-12-20",
   "items": [
    {
