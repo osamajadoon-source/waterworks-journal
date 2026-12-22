@@ -1,5 +1,215 @@
 [
  {
+  "date": "2026-12-22",
+  "items": [
+   {
+    "doi": "10.2166/wcc.2026.310",
+    "title": "Leveraging machine learning for enhanced crop production predictions amidst climate change in Quebec",
+    "authors": [
+     "Marco Alberto Nanfouet",
+     "Terence Epule Epule",
+     "Cokou Patrice Kpade",
+     "Changhui Peng"
+    ],
+    "journal": "Journal of Water and Climate Change",
+    "date": "2027-12-21",
+    "url": "https://doi.org/10.2166/wcc.2026.310",
+    "cc_by": true,
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "Machine learning (ML) has emerged as a promising tool for agricultural prediction, yet its application to long-term crop production forecasting under climate change remains limited in Québec.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.2166/wcc.2026.497",
+    "title": "Bias-corrected coupled model intercomparison project phase 6 projections of mean climate, extremes, and drought in the Sassandra River Basin, Côte d'Ivoire",
+    "authors": [
+     "George Owusu Amoah",
+     "Rachel Olawoyin",
+     "Francis Quayson"
+    ],
+    "journal": "Journal of Water and Climate Change",
+    "date": "2026-12-22",
+    "url": "https://doi.org/10.2166/wcc.2026.497",
+    "cc_by": true,
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "This study assessed changes in mean climate, climate extremes and meteorological drought in the Sassandra River Basin, Côte d'Ivoire, using ten existing bias-adjusted NEX-GDDP-CMIP6 models under SSP2-4.5 and SSP5-8.5. Daily indices were reconstructed against a common 1995–2014 baseline for 2021–2040, 2041–2060 and 2081–2100.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.2166/hydro.2026.281",
+    "title": "Fast roughness inversion in multiple water supply channels based on a kriging surrogate model",
+    "authors": [
+     "Hanyuan Li",
+     "Luyan Zhou",
+     "Yufeng Qin",
+     "Zhao Zhang",
+     "Mingrui Chen",
+     "Zhaowei Liu"
+    ],
+    "journal": "Journal of Hydroinformatics",
+    "date": "2026-12-22",
+    "url": "https://doi.org/10.2166/hydro.2026.281",
+    "cc_by": true,
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "Efficient inversion of Manning's roughness coefficient is essential for calibration of large-scale open-channel water transfer systems. However, traditional simulation–optimization methods require repeated execution of computationally expensive hydrodynamic models. To improve efficiency, this study develops a Kriging-based surrogate-assisted inversion framework.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.3390/w18243219",
+    "title": "Geothermal Fluid Circulation and Deep Volatile Transfer in the Cuona–Woka Rift, Southern Tibet: Hydrochemical and Multi-Isotopic Constraints",
+    "authors": [
+     "Ruibin Li",
+     "Xiaocheng Zhou",
+     "Jingchao Li",
+     "Bingyu Yao",
+     "Zhaojun Zeng",
+     "Yuwen Wang"
+    ],
+    "journal": "Water",
+    "date": "2026-12-21",
+    "url": "https://doi.org/10.3390/w18243219",
+    "cc_by": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/ https://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "Crustal low-velocity and high-conductivity anomalies beneath rifts in southern Tibet have been attributed to fluids or partial melt. The Cuona–Woka Rift provides an opportunity to compare these deep structures with geochemical evidence from modern springs.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.3390/w18243218",
+    "title": "Spatiotemporal Variations in Soil Erosion and Environmental Associations with Multi-Year High-Intensity Erosion Frequency in an Alpine Township: A Case Study of Waqie Town, China",
+    "authors": [
+     "Kai Qu",
+     "Heng Lu",
+     "Chao Liu",
+     "Xiaoai Dai",
+     "Lei Ma"
+    ],
+    "journal": "Water",
+    "date": "2026-12-21",
+    "url": "https://doi.org/10.3390/w18243218",
+    "cc_by": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/ https://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "Soil erosion in alpine regions exhibits pronounced interannual variability and spatial heterogeneity, making recurrent local hotspots difficult to identify from single-year assessments or region-wide trends.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.3390/w18243220",
+    "title": "Future NDVI in Southwestern China’s Transboundary River Basins Under CMIP6 Climate Scenarios",
+    "authors": [
+     "Zehui Zhou",
+     "Weidong Huang",
+     "Jiaxin Jin",
+     "Lei Yu"
+    ],
+    "journal": "Water",
+    "date": "2026-12-21",
+    "url": "https://doi.org/10.3390/w18243220",
+    "cc_by": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/ https://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "Historical greening in southwestern China’s transboundary river basins leaves open whether vegetation will continue to green across all river reaches. We projected the normalized difference vegetation index (NDVI) for 2025–2100 in nine subbasins of the Yarlung Zangbo, Nu, and Lancang river basins under SSP1–2.6, SSP2–4.5, and SSP5–8.5.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.3390/w18243217",
+    "title": "Spatiotemporal Dynamics of Storage–Discharge Nonlinearity and Its Response to Baseflow Index in Cold-Region Catchments",
+    "authors": [
+     "Zhicheng Xu",
+     "Yinjun Zhou",
+     "Chengbang Shi",
+     "Dong Zhao",
+     "Zhaohui Chai",
+     "Xia Yan"
+    ],
+    "journal": "Water",
+    "date": "2026-12-21",
+    "url": "https://doi.org/10.3390/w18243217",
+    "cc_by": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/ https://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "The power-law catchment storage–discharge relationship (CSDR) is typically embedded as a fundamental module in hydrological models. An in-depth understanding of its power-law exponent (β), as a highly sensitive parameter in hydrological models, is crucial for accurate discharge simulation.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.2166/hydro.2026.320",
+    "title": "Simulating hydrological drought-to-flood transitions associated with dry-to-wet precipitation shifts using conditional flow matching",
+    "authors": [
+     "Lulu Xie",
+     "Zengchao Hao",
+     "Baoxiang Pan",
+     "Yitong Zhang",
+     "Youlong Xia"
+    ],
+    "journal": "Journal of Hydroinformatics",
+    "date": "2026-12-21",
+    "url": "https://doi.org/10.2166/hydro.2026.320",
+    "cc_by": true,
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "Hydrological models are fundamental tools for simulating extreme events and supporting water resources management. Hydroclimatic whiplash refers to rapid transitions between anomalously dry and wet conditions, which may manifest as streamflow drought-to-flood transitions (DFTs).",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.2166/wcc.2026.325",
+    "title": "Soil moisture and climate change: a review",
+    "authors": [
+     "Kevin O. Achieng"
+    ],
+    "journal": "Journal of Water and Climate Change",
+    "date": "2026-12-22",
+    "url": "https://doi.org/10.2166/wcc.2026.325",
+    "cc_by": false,
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "excerpt": "",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.2166/wpt.2026.576",
+    "title": "Machine learning-based prediction of sewer pipe condition in large-diameter networks using random forest algorithm: a case study",
+    "authors": [
+     "Abdelhak Guerbas",
+     "Marzouk Cherrared"
+    ],
+    "journal": "Water Practice & Technology",
+    "date": "2026-12-22",
+    "url": "https://doi.org/10.2166/wpt.2026.576",
+    "cc_by": false,
+    "license": "",
+    "excerpt": "",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.1029/2026wr043441",
+    "title": "Comparison of Two‐ and Three‐Dimensional Flow Simulations in Large‐Scale River and Flood Flows Using a Hybrid Two‐ and Three‐Dimensional Flow Model",
+    "authors": [
+     "Riku Kubota",
+     "Jin Kashiwada",
+     "Yasuo Nihei"
+    ],
+    "journal": "Water Resources Research",
+    "date": "2026-12-22",
+    "url": "https://doi.org/10.1029/2026wr043441",
+    "cc_by": false,
+    "license": "",
+    "excerpt": "",
+    "source": "DOAJ"
+   },
+   {
+    "doi": "10.54386/jam.v28i4.3376",
+    "title": "Thermal and Hygrothermal Indices-Based Evaluation of Wheat Phenology under Variable Sowing Dates, Row Orientation, and Irrigation Regimes",
+    "authors": [
+     "LOVEPREET SINGH",
+     "HARLEEN KAUR",
+     "SANDEEP SINGH SANDHU",
+     "PRABHJYOT KAUR"
+    ],
+    "journal": "Journal of Agrometeorology",
+    "date": "2026-12-22",
+    "url": "https://doi.org/10.54386/jam.v28i4.3376",
+    "cc_by": false,
+    "license": "",
+    "excerpt": "",
+    "source": "DOAJ"
+   }
+  ]
+ },
+ {
   "date": "2026-12-21",
   "items": [
    {
