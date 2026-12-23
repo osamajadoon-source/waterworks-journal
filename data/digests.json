@@ -1,5 +1,222 @@
 [
  {
+  "date": "2026-12-23",
+  "items": [
+   {
+    "doi": "10.32604/cmc.2026.091369",
+    "title": "Meta Model-Based Ensemble Stacking for Intelligent Intrusion Detection Systems in Unmanned Aerial Vehicle Networks",
+    "authors": [
+     "Muhammad Nadeem Ali",
+     "Adeel Munawar",
+     "Wilasinee Samniang",
+     "Khan Muhammad Adnan",
+     "Byung-Seo Kim"
+    ],
+    "journal": "Computers, Materials & Continua",
+    "date": "2027-01-01",
+    "url": "https://doi.org/10.32604/cmc.2026.091369",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "Unmanned aerial vehicle (UAV) networks have become a promising solution for a wide range of applications, including smart agriculture, advanced surveillance systems, and, most importantly, the establishment of temporary communication infrastructures during emergencies caused by natural disasters such as floods and earthquakes.",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.32604/cmc.2026.089546",
+    "title": "Mitigating DDoS TCP Flooding Attacks in IoT and Computer Networks at Packet-Level Using Flow-Level Classification and Multiagent Reinforcement Learning",
+    "authors": [
+     "Cesar Rodriguez-Villagra",
+     "Sergio Martin-Reizabal",
+     "Ruben Ruiz-Gonzalez",
+     "Nuño Basurto",
+     "Álvaro Herrero"
+    ],
+    "journal": "Computers, Materials & Continua",
+    "date": "2027-01-01",
+    "url": "https://doi.org/10.32604/cmc.2026.089546",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "The proliferation of Internet of Things (IoT) devices has expanded the attack surface for Distributed Denial of Service (DDoS) attacks, which often exhaust network buffers. Most AI-based defenses detect attacks first and then apply static mitigation rules that are not adapted to the state of each device.",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.3390/w0004691109",
+    "title": "Event-Scale Effects of Cover Crops on Flood Peak Magnitude and Timing in an Ungauged Semiarid Watershed",
+    "authors": [
+     "Saeedeh Abedzadeh",
+     "Ali Mirchi",
+     "Abubakarr Mansaray",
+     "Kevin Wagner",
+     "Srinivasulu Ale",
+     "Sara Alian"
+    ],
+    "journal": "Water",
+    "date": "2026-12-22",
+    "url": "https://doi.org/10.3390/w0004691109",
+    "cc_by": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/ https://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "Cover crops (CCs) can improve soil cover and infiltration, but their downstream flood-mitigation effects remain less understood in ungauged semiarid agricultural watersheds, particularly across design-storm return periods.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.3390/w0004721487",
+    "title": "Nonlinear Response of Ecosystem Service Value to the Water Quality Gradient and Policy Threshold Effects: A Case Study of Lake Dianchi, China",
+    "authors": [
+     "Zhanpeng Du",
+     "Tianyu Li",
+     "Kunyan Wang",
+     "Yinglan Xue",
+     "Qingfeng Xiao",
+     "Rulan Yang"
+    ],
+    "journal": "Water",
+    "date": "2026-12-22",
+    "url": "https://doi.org/10.3390/w0004721487",
+    "cc_by": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/ https://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "Improving water quality is widely assumed to raise the value of ecosystem services, yet restoration targets for plateau lakes are seldom tested against this assumption.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.3390/w0004755662",
+    "title": "Hydraulic Characteristics of Multiphase Flow in Sewer Conduits: Laboratory and Field Investigations",
+    "authors": [
+     "Tudor-Adrian Florea",
+     "Corina Boncescu",
+     "Dan Niculae Robescu"
+    ],
+    "journal": "Water",
+    "date": "2026-12-22",
+    "url": "https://doi.org/10.3390/w0004755662",
+    "cc_by": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/ https://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "This study presents an experimental and field investigation of head losses in two-phase water–sediment flow in sewer pipelines, focusing on the influence of suspended solids on hydraulic energy dissipation and velocity distribution under both laboratory and in situ conditions.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.3390/w0004664650",
+    "title": "Acoustic Stimulation-Driven Behavioral Responses in Zebrafish for High-Specificity Water-Quality Early Warning and Ecological Risk Assessment",
+    "authors": [
+     "Yi Huang",
+     "Cong Niu",
+     "Yaqiong Lan",
+     "Ning Jia",
+     "Jianwei Yang",
+     "Xiaofang Dang"
+    ],
+    "journal": "Water",
+    "date": "2026-12-22",
+    "url": "https://doi.org/10.3390/w0004664650",
+    "cc_by": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/ https://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "Conventional water-quality early-warning systems rely solely on fish locomotor behaviors, which cannot distinguish reversible physiological stress from persistent pollutant-induced neural functional disruption. To address this limitation, adult zebrafish (Danio rerio) and TDCIPP (a neurotoxic organophosphate flame retardant) were used.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.2166/wcc.2026.439",
+    "title": "A machine learning–based approach to detect and assess thaw pond change in permafrost landscapes",
+    "authors": [
+     "Sharon Kuo",
+     "Siona Roberts",
+     "Emma L. Verstraete",
+     "Alexandra J. Zachwieja"
+    ],
+    "journal": "Journal of Water and Climate Change",
+    "date": "2026-12-23",
+    "url": "https://doi.org/10.2166/wcc.2026.439",
+    "cc_by": false,
+    "license": "http://creativecommons.org/licenses/by-nd/4.0/",
+    "excerpt": "",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.2166/wpt.2026.595",
+    "title": "Household-scale hybrid treatment wetlands operated for on-site reuse in peri-urban Mexico City: sixteen months of performance, kinetics and microbial development",
+    "authors": [
+     "Tania L. Gómez-Borraz",
+     "Mario A. Salinas-Toledano",
+     "Linghui Shi",
+     "Fabien Cholet",
+     "Umer Z. Ijaz",
+     "Stephanie Connelly"
+    ],
+    "journal": "Water Practice & Technology",
+    "date": "2026-12-23",
+    "url": "https://doi.org/10.2166/wpt.2026.595",
+    "cc_by": false,
+    "license": "",
+    "excerpt": "",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.31774/2712-9357-2026-16-4-79-100",
+    "title": "TECHNOLOGICAL PARAMETERS FOR THE DRAINAGE AND DISCHARGE WATER TREATMENT FROM A RICE IRRIGATION SYSTEM",
+    "authors": [
+     " Darya V. Milchenkova",
+     " Tatyana I. Drovovozova"
+    ],
+    "journal": "Мелиорация и гидротехника",
+    "date": "2026-12-23",
+    "url": "https://doi.org/10.31774/2712-9357-2026-16-4-79-100",
+    "cc_by": false,
+    "license": "",
+    "excerpt": "",
+    "source": "DOAJ"
+   },
+   {
+    "doi": "10.31774/2712-9357-2026-16-4-61-78",
+    "title": "IMPROVING THE METHOD FOR CALCULATING IRRIGATION TERMS AND RATES FOR VEGETABLE CROPS UNDER DRIP IRRIGATION",
+    "authors": [
+     "Roman S. Masnyi ",
+     " Georgiy T. Balakay",
+     " Irina V. Gurina",
+     " Fedor G. Tagirov",
+     "Daniil I. Antonenko ",
+     "Alexander P.  Tishenko "
+    ],
+    "journal": "Мелиорация и гидротехника",
+    "date": "2026-12-23",
+    "url": "https://doi.org/10.31774/2712-9357-2026-16-4-61-78",
+    "cc_by": false,
+    "license": "",
+    "excerpt": "",
+    "source": "DOAJ"
+   },
+   {
+    "doi": "10.31774/2712-9357-2026-16-4-1-19",
+    "title": "RESULTS AND PROSPECTS OF IMPLEMENTING INFORMATION TECHNOLOGY (IT) TOOLS FOR CALCULATING WATER USE PLANS FOR IRRIGATION SYSTEMS",
+    "authors": [
+     "Igor V. Olgarenko ",
+     "Vladimir I. Olgarenko "
+    ],
+    "journal": "Мелиорация и гидротехника",
+    "date": "2026-12-23",
+    "url": "https://doi.org/10.31774/2712-9357-2026-16-4-1-19",
+    "cc_by": false,
+    "license": "",
+    "excerpt": "",
+    "source": "DOAJ"
+   },
+   {
+    "doi": "10.1080/16549716.2026.2674432",
+    "title": "Integrating GIS and local knowledge for optimised medical supply prepositioning in flood-prone Nigeria: a strategic framework",
+    "authors": [
+     "Maria Massironi",
+     "Modupe Jimoh",
+     "Jeremiah Ogah",
+     "Olatunji Matthew Kolawole",
+     "Martin Bounds"
+    ],
+    "journal": "Global Health Action",
+    "date": "2026-12-23",
+    "url": "https://doi.org/10.1080/16549716.2026.2674432",
+    "cc_by": false,
+    "license": "",
+    "excerpt": "",
+    "source": "DOAJ"
+   }
+  ]
+ },
+ {
   "date": "2026-12-22",
   "items": [
    {
