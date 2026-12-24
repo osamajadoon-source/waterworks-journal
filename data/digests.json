@@ -1,5 +1,223 @@
 [
  {
+  "date": "2026-12-24",
+  "items": [
+   {
+    "doi": "10.52088/ijesty.v7i1.2104",
+    "title": "Development and Cross-Basin Verification of Snyder Synthetic Unit Hydrograph Parameters Using Nonlinear Regression: A Parameter-Wise Assessment",
+    "authors": [
+     "Riman Riman",
+     "Abdul Halim"
+    ],
+    "journal": "International Journal of Engineering Science and Information Technology",
+    "date": "2027-01-02",
+    "url": "https://doi.org/10.52088/ijesty.v7i1.2104",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "This study addresses the difficulty of estimating Snyder synthetic unit hydrograph (SUH) parameters when hydrological observations are limited, and relationships developed in one basin may not transfer reliably to another.",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.1039/d6sc07518e",
+    "title": "Condition-dependent ion-pair recognition and extraction of LiCl and NaCl by a heteroditopic calix[4]arene–calix[4]pyrrole receptor",
+    "authors": [
+     "Oh, Ju Hyun",
+     "Seung Hyeon Kim",
+     "Na Yun Park",
+     "Feifan Yin",
+     "Vincent Lynch",
+     "Qing Guo He"
+    ],
+    "journal": "Chemical Science",
+    "date": "2027-01-01",
+    "url": "https://doi.org/10.1039/d6sc07518e",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "The selective recognition and extraction of alkali metal chlorides remain challenging due to the competing effects of ion hydration, lattice energies, and weak ion-pairing interactions in polar environments. We report a heteroditopic calix[4]arene-calix[4]pyrrole receptor (1) that exhibits a condition-dependent switching in selectivity for alkali metal chloride salts.",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.3390/w0004762427",
+    "title": "MgCl2-Activated Green Tea Residue Biochar for Nitrate Nitrogen Removal: Adsorption Performance and Mechanistic Interpretation",
+    "authors": [
+     "Haocheng Yi",
+     "Honglin Lin",
+     "Wentao Wang",
+     "Taihong Yan",
+     "Yulun Nie",
+     "Yong Li"
+    ],
+    "journal": "Water",
+    "date": "2026-12-24",
+    "url": "https://doi.org/10.3390/w0004762427",
+    "cc_by": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/ https://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "Green tea residue, an abundant agricultural by-product, was converted into MgCl2-activated biochar (GTMgCl2-700) and evaluated for nitrate nitrogen (NO3−-N) removal from water, with pristine biochar (GT-700) as a reference.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.3390/w0004767887",
+    "title": "Seawater Lithium Extraction: Knowledge Evolution, Technological Advances, and Future Prospects",
+    "authors": [
+     "Kun Cao",
+     "Guangzu Bai",
+     "Junbao Jin",
+     "Yurong Zheng",
+     "Xinnian Wu"
+    ],
+    "journal": "Water",
+    "date": "2026-12-24",
+    "url": "https://doi.org/10.3390/w0004767887",
+    "cc_by": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/ https://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "Seawater offers a vast lithium resource, yet its exploitation is constrained by extremely low lithium concentrations and complex ionic composition. This study combines a bibliometric analysis of 353 Web of Science publications (2000–2026) with publication growth modeling and a complementary literature review.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.3390/w0004741661",
+    "title": "Contaminants of Emerging Concern in Municipal Wastewater: Removal and Environmental Risk Reduction by Ozonation and Advanced Oxidation Processes Under the EU Directive 2024/3019",
+    "authors": [
+     "Stefano Tasselli",
+     "Sara Valsecchi",
+     "Stefano Polesello",
+     "Laura Marziali",
+     "Francesca Cappelli",
+     "Eleonora Pasinetti"
+    ],
+    "journal": "Water",
+    "date": "2026-12-24",
+    "url": "https://doi.org/10.3390/w0004741661",
+    "cc_by": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/ https://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "The occurrence, removal, and environmental risk of selected contaminants of emerging concern (pharmaceuticals, synthetic fragrances, and an industrial compound) were investigated in a municipal wastewater treatment plant (WWTP) in Northern Italy.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.3390/w0004756697",
+    "title": "Factorial Design-Enhanced Hybridisation of Poly-Ferric Sulphate and Biochar for Aquaculture Wastewater Treatment",
+    "authors": [
+     "Nurul Aqilah Mohamad",
+     "Sofiah Hamzah",
+     "Nur Diyana Suzaimi",
+     "Asmadi Ali",
+     "Mohammad Hakim Che Harun",
+     "Nazaitulshila Rasit"
+    ],
+    "journal": "Water",
+    "date": "2026-12-24",
+    "url": "https://doi.org/10.3390/w0004756697",
+    "cc_by": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/ https://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "Aquaculture wastewater contains suspended solids and dissolved nutrients, including ammonia and phosphate, that require effective treatment before discharge. This study developed a pre-hybridised poly-ferric sulphate (PFS)-biochar coagulant for the simultaneous removal of turbidity, ammonia-nitrogen and total phosphorus from actual aquaculture wastewater.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.2166/wst.2026.386",
+    "title": "Energy impacts of integrated anaerobic treatment of high-strength waste streams on cruise ships",
+    "authors": [
+     "Stephan Köster",
+     "Arne Holger Freyschmidt",
+     "Dagmar Pohl"
+    ],
+    "journal": "Water Science & Technology",
+    "date": "2026-12-24",
+    "url": "https://doi.org/10.2166/wst.2026.386",
+    "cc_by": true,
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "A flow scheme of the proposed CLEANplus concept. Biogas is produced from anaerobic pre-treatment of blackwater and galley wastewater as well as from digestion of food waste and excess sludge.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.2166/wrd.2026.096",
+    "title": "Aquatic plant liquid carbon source boosts denitrification in deep constructed wetlands treating low C/N wastewater: performance and microbial mechanisms",
+    "authors": [
+     "Moxi Xue",
+     "Jinyong Zhang",
+     "Jielin Li",
+     "Yuming Jing",
+     "Yuanyuan Li",
+     "Qian Wang"
+    ],
+    "journal": "Water Reuse",
+    "date": "2026-12-23",
+    "url": "https://doi.org/10.2166/wrd.2026.096",
+    "cc_by": true,
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "Schematic of the closed-loop process: yellow iris straw soaked at ambient temperature becomes the liquid carbon source APLCS, dosed into a deep anaerobic constructed wetland to enhance denitrification and nitrogen removal from low C/N wastewater.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.2166/wrd.2026.063",
+    "title": "Long-term durable RF plasma-engineered surface functionalized membranes for the treatment of crude oil–water emulsions",
+    "authors": [
+     "Ankit Rawal",
+     "Dipankar Pal"
+    ],
+    "journal": "Water Reuse",
+    "date": "2026-12-23",
+    "url": "https://doi.org/10.2166/wrd.2026.063",
+    "cc_by": true,
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "Schematic illustration showing the behaviour of oil–water emulsions on hydrophobic and hydrophilic membrane surfaces, highlighting differences in droplet interaction, adhesion, and surface wetting. Membrane fouling is a significant challenge in pressure-driven operations of polymeric membranes due to their inherent hydrophobic nature.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.22034/gjesm.2027.02.14",
+    "title": "Functional performance assessment of gravity aeration in groundwater iron removal through turbidity generation and suspended solids loading",
+    "authors": [
+     "E. Azmanajaya",
+     "H. Hermansyah",
+     "I. Raming",
+     "S.W. Respati",
+     "C.A. Paulus"
+    ],
+    "journal": "Global journal of environmental science and management",
+    "date": "2027-04-01",
+    "url": "https://doi.org/10.22034/gjesm.2027.02.14",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.22034/gjesm.2027.02.04",
+    "title": "Flood susceptibility modeling of river overflow using an ensemble voting model",
+    "authors": [
+     "S. Sitthikankun",
+     "N. Suriyanon",
+     "C. Aryupong",
+     "D. Rinchumphu"
+    ],
+    "journal": "Global journal of environmental science and management",
+    "date": "2027-04-01",
+    "url": "https://doi.org/10.22034/gjesm.2027.02.04",
+    "cc_by": true,
+    "license": "cc-by",
+    "excerpt": "",
+    "source": "OpenAlex"
+   },
+   {
+    "doi": "10.2166/wcc.2026.229",
+    "title": "Harnessing physics-informed neural networks coupled with long short-term memory variants for climate-sensitive mountain basin: a novel deep learning approach for streamflow prediction",
+    "authors": [
+     "Afed Ullah Khan",
+     "Mehran Khan",
+     "Nassir Alarifi",
+     "Basir Ullah",
+     "Dominika Dąbrowska",
+     "Mahmoud E. Abd-Elmaboud"
+    ],
+    "journal": "Journal of Water and Climate Change",
+    "date": "2026-12-24",
+    "url": "https://doi.org/10.2166/wcc.2026.229",
+    "cc_by": false,
+    "license": "http://creativecommons.org/licenses/by-nd/4.0/",
+    "excerpt": "",
+    "source": "Crossref"
+   }
+  ]
+ },
+ {
   "date": "2026-12-23",
   "items": [
    {
