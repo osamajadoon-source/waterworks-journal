@@ -1,5 +1,215 @@
 [
  {
+  "date": "2026-12-25",
+  "items": [
+   {
+    "doi": "10.3390/w0004660688",
+    "title": "A Data-Driven Framework for Regional Groundwater Depth Estimation Under Limited Monitoring Conditions",
+    "authors": [
+     "Zhihan Li",
+     "Jinchang Sheng",
+     "Linting Zhao"
+    ],
+    "journal": "Water",
+    "date": "2026-12-25",
+    "url": "https://doi.org/10.3390/w0004660688",
+    "cc_by": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/ https://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "Regional groundwater depth (RGWD) is an important indicator of regional groundwater conditions and provides essential information for sustainable groundwater management. However, accurately characterizing regional groundwater dynamics remains challenging under constrained monitoring resources.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.3390/w0004766816",
+    "title": "Interannual Variations in PFAS in Two Typical Electroplating Parks and Their Implications for Wastewater Treatment and Receiving Environments",
+    "authors": [
+     "Xiangzhe Jiang",
+     "Boming Fu",
+     "Zhiqiang Qin",
+     "Yong Chen",
+     "Shubo Deng"
+    ],
+    "journal": "Water",
+    "date": "2026-12-25",
+    "url": "https://doi.org/10.3390/w0004766816",
+    "cc_by": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/ https://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "The replacement of perfluorooctanesulfonate (PFOS) by alternative mist suppressants changes the composition of per- and polyfluoroalkyl substances (PFAS) in chromium-plating wastewater. In this study, PFAS were investigated in two electroplating parks during 2023–2026, including their behavior during wastewater treatment and occurrence in nearby river water and sediment.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.3390/w0004716964",
+    "title": "Multi-Scale Statistical Predictability of Daily Reference Evapotranspiration Across Forecast Leads: Temporal Information and Conditional Fusion Gains",
+    "authors": [
+     "Yuchen Wang",
+     "Yu Zhang",
+     "Nan Ding"
+    ],
+    "journal": "Water",
+    "date": "2026-12-25",
+    "url": "https://doi.org/10.3390/w0004716964",
+    "cc_by": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/ https://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "Reliable forecasting of reference evapotranspiration (ET0) requires understanding how information at different temporal scales contributes to predictability and when seasonal information complements recent weather observations. Using daily records from 50 stations across mainland China (1985–2024), we compared weather-driven, date-informed, additive, and structured fusion models for forecasts one to seven days ahead.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.3390/w0004740506",
+    "title": "Prokaryotic and Eukaryotic Microbial Communities Differ Among Urban Rivers with Contrasting Reclaimed Water and Effluent Inputs",
+    "authors": [
+     "Yiheng Chen",
+     "Yachao Wang",
+     "Qian Li",
+     "Yuan Wang",
+     "Congyu Chai",
+     "Ruixi Mao"
+    ],
+    "journal": "Water",
+    "date": "2026-12-24",
+    "url": "https://doi.org/10.3390/w0004740506",
+    "cc_by": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/ https://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "Globally, anthropogenic inputs of reclaimed water or effluent can substantially alter riverine microbial communities, but how different anthropogenic inputs (reclaimed water vs. effluent) differentially reshape prokaryotic and eukaryotic communities remains unclear.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.1016/j.htopen.2026.100111",
+    "title": "Performance evaluation of the HEC-HMS model for rainfall-runoff simulation in the Muger sub-basin, Abbay basin, Ethiopia",
+    "authors": [
+     "Bayisa Gedafa Kankure",
+     "Wakjira Takala Dibaba",
+     "Tamene Adugna Demissie"
+    ],
+    "journal": "H2Open Journal",
+    "date": "2027-02",
+    "url": "https://doi.org/10.1016/j.htopen.2026.100111",
+    "cc_by": true,
+    "license": "https://www.elsevier.com/tdm/userlicense/1.0/ https://www.elsevier.com/legal/tdmrep-license http://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.2166/wst.2026.392",
+    "title": "Risk-controlled greywater reuse for arid urban landscape irrigation, an integrated screening and operational decision framework",
+    "authors": [
+     "Mohamed M. Mahmoud"
+    ],
+    "journal": "Water Science & Technology",
+    "date": "2026-12-26",
+    "url": "https://doi.org/10.2166/wst.2026.392",
+    "cc_by": false,
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "excerpt": "",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.2166/ws.2026.236",
+    "title": "Heavy metals in urban tap water of Chittagong City Corporation: levels, sources, and human health risk assessment",
+    "authors": [
+     "Md. Safiur Rahman",
+     "Mst. Farzana Rahman Zuthi",
+     "Farjana Khan",
+     "Md. Ajijur Rahman",
+     "Md Zubair",
+     "Bilton Basak"
+    ],
+    "journal": "Water Supply",
+    "date": "2026-12-26",
+    "url": "https://doi.org/10.2166/ws.2026.236",
+    "cc_by": false,
+    "license": "",
+    "excerpt": "",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.12476/kczhly.202408120233",
+    "title": "Research Progress of Zero Discharge Technology and Equipment for Quarry Wastewater",
+    "authors": [
+     "Mingyue XIA",
+     "Xiabiao GU",
+     "Yongjie BU",
+     "Heng YANG",
+     "Kangjian ZENG",
+     "Wenqing PENG"
+    ],
+    "journal": "Kuangchan zonghe liyong",
+    "date": "2026-12-25",
+    "url": "https://doi.org/10.12476/kczhly.202408120233",
+    "cc_by": false,
+    "license": "",
+    "excerpt": "",
+    "source": "DOAJ"
+   },
+   {
+    "doi": "https://www.cetjournal.it/index.php/cet/article/view/16689",
+    "title": "Predicting Specific Energy Consumption in Ion-Exchange Wastewater Treatment using Random Forest and XGBoost",
+    "authors": [
+     "Utkir Safarov",
+     "Davron Panjiev ",
+     "Kamola Abdullaeva",
+     "Abdurakhmon Mirkomilov",
+     "Farida Islomova",
+     "Umidjon Ruziev"
+    ],
+    "journal": "Chemical Engineering Transactions",
+    "date": "2026-12-25",
+    "url": "https://www.cetjournal.it/index.php/cet/article/view/16689",
+    "cc_by": false,
+    "license": "",
+    "excerpt": "",
+    "source": "DOAJ"
+   },
+   {
+    "doi": "https://www.cetjournal.it/index.php/cet/article/view/16712",
+    "title": "Valorization of Mineralized Wastewater from the Shortan Gas Chemical Complex for Production of Powdered Technical Detergent: Physicochemical Characterization and Environmental Assessment",
+    "authors": [
+     "Durdonakhon Saidova",
+     "Nazokat Erkaeva",
+     "Dildora Tursunova",
+     "Bibigul Koshanova",
+     "Aktam Erkaev"
+    ],
+    "journal": "Chemical Engineering Transactions",
+    "date": "2026-12-25",
+    "url": "https://www.cetjournal.it/index.php/cet/article/view/16712",
+    "cc_by": false,
+    "license": "",
+    "excerpt": "",
+    "source": "DOAJ"
+   },
+   {
+    "doi": "https://www.cetjournal.it/index.php/cet/article/view/16755",
+    "title": "Reclamation-based Treatment of Industrial Wastewater using a Magnetic Drum Separator",
+    "authors": [
+     "Muqaddam Bekmuratova",
+     "Nodirbek Rustambekovich Yusufbekov"
+    ],
+    "journal": "Chemical Engineering Transactions",
+    "date": "2026-12-25",
+    "url": "https://www.cetjournal.it/index.php/cet/article/view/16755",
+    "cc_by": false,
+    "license": "",
+    "excerpt": "",
+    "source": "DOAJ"
+   },
+   {
+    "doi": "https://www.cetjournal.it/index.php/cet/article/view/16772",
+    "title": "Design of Efficient Visible-Light-Active Photocatalysts based on Mixed Phthalocyanine/Metal Oxides for Water Treatment",
+    "authors": [
+     "Albert R. Koldarov",
+     "Mastura Aripova",
+     "Odiljon Abdurakhmonov"
+    ],
+    "journal": "Chemical Engineering Transactions",
+    "date": "2026-12-25",
+    "url": "https://www.cetjournal.it/index.php/cet/article/view/16772",
+    "cc_by": false,
+    "license": "",
+    "excerpt": "",
+    "source": "DOAJ"
+   }
+  ]
+ },
+ {
   "date": "2026-12-24",
   "items": [
    {
