@@ -1,5 +1,213 @@
 [
  {
+  "date": "2026-12-26",
+  "items": [
+   {
+    "doi": "10.2166/wpt.2026.598",
+    "title": "Assessment of nonrevenue water using the IWA/AWWA water audit method: evidence from Bahir Dar, Ethiopia",
+    "authors": [
+     "Yibeltal Fentahun Aycheh",
+     "Mulugeta Azeze Belete",
+     "Adugnaw Tadesse Akale",
+     "Dagnachew Aklog"
+    ],
+    "journal": "Water Practice & Technology",
+    "date": "2026-12-28",
+    "url": "https://doi.org/10.2166/wpt.2026.598",
+    "cc_by": true,
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "Flow and pressure measurements in Bahir Dar show 73.18% nonrevenue water, dominated by real losses, with an infrastructure leakage index of 45.75. Nonrevenue water (NRW) challenges the financial viability and operational efficiency of water utilities in developing countries.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.3390/w0004727310",
+    "title": "Integrating PESTLE–AHP for Wetland Nature-Based Solutions in Europe: Regional Agreement Analysis",
+    "authors": [
+     "Bojan Srđević",
+     "Paul Goriup",
+     "Zorica Srđević",
+     "Senka Ždero",
+     "Stefan Petrea",
+     "Dragos Cristea"
+    ],
+    "journal": "Water",
+    "date": "2026-12-24",
+    "url": "https://doi.org/10.3390/w0004727310",
+    "cc_by": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/ https://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "Nature-Based Solutions (NbS) are increasingly recognized as important approaches to wetland restoration and addressing interconnected environmental and societal challenges. However, their prioritization depends on regional political, economic, social, technological, legal, and environmental (PESTLE) contexts.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.3390/w0004711482",
+    "title": "Exposure Duration and Combined Exposure Shape Physiological Responses to Metformin, Guanylurea, and Artificial Sweeteners in Aquatic Primary Producers",
+    "authors": [
+     "Marcelo Pedrosa Gomes",
+     "Rafael Bertini Simião",
+     "Nicole Geraldine de Paula Marques Witt",
+     "Leila Teresinha Maranho",
+     "João Gabriel Silva Ferreira",
+     "Daniella Nogueira Moraes Carneiro"
+    ],
+    "journal": "Water",
+    "date": "2026-12-24",
+    "url": "https://doi.org/10.3390/w0004711482",
+    "cc_by": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/ https://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "Wastewater-associated pharmaceuticals, transformation products, and artificial sweeteners frequently co-occur in aquatic environments; however, their physiological effects on primary producers remain poorly understood across exposure durations and mixtures.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.3390/w0004732063",
+    "title": "Effects of Staggered Spur Dike Arrangements on Hydrodynamic Structures and Sediment Deposition in a 180° Bend",
+    "authors": [
+     "Dandan Liu",
+     "Suijv Lv",
+     "Fang Wang",
+     "Chunguang Li"
+    ],
+    "journal": "Water",
+    "date": "2026-12-24",
+    "url": "https://doi.org/10.3390/w0004732063",
+    "cc_by": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/ https://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "To investigate the effects of different spur dike arrangements on hydrodynamic structures and sediment transport in sharply curved channels, a 180° bend was selected as the study domain. Three spur dike deflection angles (upstream-oriented, perpendicular, and downstream-oriented) and three arrangement configurations (single spur dike, staggered spur dikes, and closely spaced staggered spur dikes) were considered.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.3390/w0004776065",
+    "title": "Study on Dynamic Response and Flow-Induced Vibration of Arc-Shaped Gate Under Dynamic Ice–Water–Gate Coupling Analysis",
+    "authors": [
+     "Yanchun Yu",
+     "Yongxin An",
+     "Zhonghao Zhang",
+     "Ziyan Zhao",
+     "Yi Zhong",
+     "Chengda Han"
+    ],
+    "journal": "Water",
+    "date": "2026-12-24",
+    "url": "https://doi.org/10.3390/w0004776065",
+    "cc_by": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/ https://creativecommons.org/licenses/by/4.0/",
+    "excerpt": "This study develops a steel gate model based on an arched gate in a Heilongjiang hydropower project to ensure safe operation in cold regions. A key novelty is the explicit incorporation of water flow velocity into the ice–water–gate fluid–structure interaction (FSI) analysis, which has been neglected in previous works.",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.2166/wst.2026.393",
+    "title": "Environmental characteristics of microplastics across different watershed settings in the Qiantang River Basin, China",
+    "authors": [
+     "Yihong Zhang",
+     "Die Li",
+     "Mingzhi Liu"
+    ],
+    "journal": "Water Science & Technology",
+    "date": "2026-12-28",
+    "url": "https://doi.org/10.2166/wst.2026.393",
+    "cc_by": false,
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "excerpt": "",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.2166/wcc.2026.564",
+    "title": "Perspective on effectiveness of current agricultural best management practices for water quality management under a changing climate",
+    "authors": [
+     "Golnaz Ezzati",
+     "PerErik Mellander"
+    ],
+    "journal": "Journal of Water and Climate Change",
+    "date": "2026-12-26",
+    "url": "https://doi.org/10.2166/wcc.2026.564",
+    "cc_by": false,
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "excerpt": "",
+    "source": "Crossref"
+   },
+   {
+    "doi": "10.1080/21650020.2026.2784549",
+    "title": "Multi-temporal flood extent mapping using Sentinel-1 SAR and Sentinel-2 optical data: an integrated NDFI-based approach in the Minab watershed Iran",
+    "authors": [
+     "Fariborz Mohammadi",
+     "Maryam Heydarzadeh"
+    ],
+    "journal": "Urban, Planning and Transport Research",
+    "date": "2026-12-26",
+    "url": "https://doi.org/10.1080/21650020.2026.2784549",
+    "cc_by": false,
+    "license": "",
+    "excerpt": "",
+    "source": "DOAJ"
+   },
+   {
+    "doi": "10.1029/2025wr043094",
+    "title": "Assessing Sharp Transitions in Water Availability: A Framework to Reconcile Drought and Flood Dynamics",
+    "authors": [
+     "Jieru Yan",
+     "Jiefeng Wu",
+     "Tianyuan Zheng"
+    ],
+    "journal": "Water Resources Research",
+    "date": "2026-12-26",
+    "url": "https://doi.org/10.1029/2025wr043094",
+    "cc_by": false,
+    "license": "",
+    "excerpt": "",
+    "source": "DOAJ"
+   },
+   {
+    "doi": "10.22067/jcesc.2026.97772.1443",
+    "title": "Irrigation Regimes and Planting Arrangement Effects on Growth Dynamics, Yield, and Water Use Efficiency of Maize (Zea mays L.) under Semi-Arid Conditions",
+    "authors": [
+     "M Mohammaddost",
+     "J Nabati",
+     "A Nezami"
+    ],
+    "journal": "پژوهشهای زراعی ایران",
+    "date": "2026-12-26",
+    "url": "https://doi.org/10.22067/jcesc.2026.97772.1443",
+    "cc_by": false,
+    "license": "",
+    "excerpt": "",
+    "source": "DOAJ"
+   },
+   {
+    "doi": "10.22055/jhs.2026.51390.1372",
+    "title": "Optimization of Static Operating Rule curves for Gated Spillways of Dams Under Flood Conditions",
+    "authors": [
+     "Mohammadreza Masoudimoghaddam",
+     "Saman Espahbodinia",
+     "Jafar Yazdi",
+     "Maedeh Behifar",
+     "Jamal Aghayari"
+    ],
+    "journal": "Journal of Hydraulic Structures",
+    "date": "2026-12-26",
+    "url": "https://doi.org/10.22055/jhs.2026.51390.1372",
+    "cc_by": false,
+    "license": "",
+    "excerpt": "",
+    "source": "DOAJ"
+   },
+   {
+    "doi": "10.22055/jhs.2026.51239.1369",
+    "title": "Development of an Efficient Multi-Reach Partitioning Approach with Linear Muskingum Method and Weighted Mean of Vectors Algorithm for Inverse Flood Routing",
+    "authors": [
+     "Maziar Rastegarfar",
+     "Ali Raeisi Isa-Abadi",
+     "Hamed R. Zarif Sanayei"
+    ],
+    "journal": "Journal of Hydraulic Structures",
+    "date": "2026-12-26",
+    "url": "https://doi.org/10.22055/jhs.2026.51239.1369",
+    "cc_by": false,
+    "license": "",
+    "excerpt": "",
+    "source": "DOAJ"
+   }
+  ]
+ },
+ {
   "date": "2026-12-25",
   "items": [
    {
